@@ -1,0 +1,10 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="15" height="14.8799" viewBox="0 0 15 14.8799" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 2147224754">
+<path id="Vector 25525" d="M10 13.5858L14 13.5858" stroke-width="2" stroke-linecap="round" stroke="white"/>
+<mask id="stroke0_0_125" maskUnits="userSpaceOnUse" x="0" y="-0.414211" width="15" height="16" fill="black">
+<rect fill="white" y="-0.414211" width="15" height="16"/>
+<path d="M2 9.63828C2 9.37307 2.10536 9.11871 2.29289 8.93118L8.93112 2.2929C9.32164 1.90237 9.9548 1.90237 10.3453 2.29289L12.587 4.53452C12.9775 4.92505 12.9775 5.55821 12.587 5.94874L5.94879 12.587C5.76126 12.7745 5.5069 12.8799 5.24168 12.8799H3C2.44772 12.8799 2 12.4322 2 11.8799V9.63828Z"/>
+</mask>
+<path id="Rectangle 455653589" d="M12.587 4.53452L10.3453 2.29289C9.9548 1.90237 9.32164 1.90237 8.93112 2.2929L2.29289 8.93118C2.10536 9.11871 2 9.37307 2 9.63828V11.8799C2 12.4322 2.44772 12.8799 3 12.8799H5.24168C5.5069 12.8799 5.76126 12.7745 5.94879 12.587L12.587 5.94874C12.9775 5.55821 12.9775 4.92505 12.587 4.53452Z" stroke-width="4" stroke="white" mask="url(#stroke0_0_125)"/>
+</g>
+</svg>

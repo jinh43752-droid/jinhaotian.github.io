@@ -1,0 +1,16 @@
+.live-status {
+  width: 100%; height: 44px; padding: 0 20px;
+  display: flex; align-items: center; justify-content: space-between;
+  color: inherit; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-variant-numeric: tabular-nums; white-space: nowrap;
+  user-select: none;
+}
+.live-status-time { font-size: 15px; font-weight: 600; line-height: 20px; letter-spacing: .2px; }
+.live-status-info { display: flex; align-items: center; gap: 12px; }
+.live-status-network, .live-status-battery { display: flex; align-items: center; gap: 4px; font-size: 11px; line-height: 16px; }
+.live-status svg { display: block; flex-shrink: 0; }
+.live-status .is-offline, .live-status .is-low { color: #b32643; }
+
+.device-inner > .phone-statusbar { position: absolute; inset: 0 0 auto; width: 100%; height: 44px; z-index: 30; background: #fff; color: #171717; isolation: isolate; filter: none; }
+.device-inner:has(.route-activity) .phone-statusbar { filter: none; background: #211f26; color: #fff; }
+.device-inner:has(.route-activity) .live-status .is-offline, .device-inner:has(.route-activity) .live-status .is-low { color: #ffb6c5; }

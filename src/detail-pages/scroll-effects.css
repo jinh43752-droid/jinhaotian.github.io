@@ -1,0 +1,313 @@
+/* Restrained Spatial Motion & Interactive Light Choreography */
+
+/* =========================================================================
+   1. Hairline Top Reading Progress Indicator (1.5px inside .zine-nav)
+   ========================================================================= */
+.zine-progress-rail {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 1.5px;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.zine-progress-fill {
+  width: 100%;
+  height: 100%;
+  background: var(--zine-ink, #161614);
+  opacity: 0.72;
+  transform-origin: 0 50%;
+  transform: scaleX(0);
+  will-change: transform;
+}
+
+/* =========================================================================
+   2. AnimatedContent — Calm Spatial Elevation Entrance (Zero Cartoon Bounce)
+   ========================================================================= */
+.pd-editorial.is-zine .is-rb-pending {
+  opacity: 0;
+  transform: translate3d(0, 16px, 0);
+}
+
+.pd-editorial.is-zine .is-rb-visible {
+  opacity: 1;
+  transform: none;
+  transition:
+    opacity 460ms cubic-bezier(0.16, 1, 0.3, 1) var(--rb-delay, 0ms),
+    transform 580ms cubic-bezier(0.16, 1, 0.3, 1) var(--rb-delay, 0ms);
+}
+
+/* =========================================================================
+   3. ScrollFloat — Subtle Architectural Character Drift
+   ========================================================================= */
+.rb-float-heading {
+  overflow-y: visible;
+  overflow-x: clip;
+}
+
+.rb-float-vis { display: inline-block; }
+
+.rb-float-char {
+  display: inline-block;
+  transform-origin: 50% 80%;
+  will-change: transform, opacity;
+}
+
+/* =========================================================================
+   4. ScrollReveal — Soft Unblur & Luminance Sweep
+   ========================================================================= */
+.rb-reveal-vis { display: inline; }
+
+.rb-reveal-piece {
+  display: inline-block;
+  will-change: opacity, filter, transform;
+}
+
+/* =========================================================================
+   5. Quiet Spatial Watermark Ribbon (Replaces Chunky Colored Marquee Tape)
+   ========================================================================= */
+.rb-velocity-band {
+  position: relative;
+  width: 100%;
+  margin-block: clamp(12px, 2.4vw, 24px);
+  padding-block: 10px;
+  border: 0;
+  background: transparent;
+  overflow: hidden;
+  display: grid;
+  gap: 2px;
+  mask-image: linear-gradient(to right, transparent 0%, #000 14%, #000 86%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 14%, #000 86%, transparent 100%);
+}
+
+.rb-velocity-row {
+  overflow: hidden;
+  width: 100%;
+}
+
+.rb-velocity-track {
+  display: flex;
+  width: max-content;
+  white-space: nowrap;
+  will-change: transform;
+}
+
+.rb-velocity-copy {
+  flex: none;
+  padding-right: 26px;
+  font: 300 clamp(26px, 4vw, 48px)/1.12 var(--font-display);
+  letter-spacing: 0.06em;
+  color: rgba(22, 22, 20, 0.075);
+  text-transform: uppercase;
+}
+
+.rb-velocity-row.is-outline .rb-velocity-copy {
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  -webkit-text-stroke: 1px rgba(22, 22, 20, 0.085);
+}
+
+/* =========================================================================
+   6. ScrollStack — Soft Spatial Card Layering with Subtle Optical Depth Blur
+   ========================================================================= */
+@media (min-width: 780px) {
+  .rb-stack {
+    position: relative;
+    padding-bottom: 24px;
+  }
+
+  .rb-stack > .rb-stack-card {
+    position: sticky;
+    top: calc(var(--zine-nav-h, 64px) + 24px + var(--rb-stack-idx, 0) * 16px);
+    transform-origin: 50% 0%;
+    will-change: transform, filter;
+  }
+}
+
+.rb-stack-card { position: relative; }
+
+.rb-stack-shade {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: #f4f4f1;
+  opacity: var(--rb-stack-dim, 0);
+  pointer-events: none;
+  z-index: 5;
+}
+
+/* =========================================================================
+   7. ScrollExpand — Serene Gallery Frame Expansion
+   ========================================================================= */
+.rb-expand-section {
+  position: relative;
+  padding-inline: var(--zine-gutter, 32px);
+  margin-top: clamp(10px, 1.8vw, 20px);
+}
+
+.rb-expand-track {
+  position: relative;
+  width: 100%;
+}
+
+.rb-expand-stage {
+  position: sticky;
+  top: var(--zine-nav-h, 64px);
+  width: 100%;
+  height: calc(100dvh - var(--zine-nav-h, 64px));
+  display: grid;
+  place-items: center;
+  padding-block: 18px;
+  box-sizing: border-box;
+}
+
+.rb-expand-frame {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 22px;
+  background: #e9e9e5;
+  box-shadow: 0 28px 64px -26px rgba(18, 20, 24, 0.16);
+  will-change: clip-path;
+}
+
+.rb-expand-media {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform-origin: center;
+  will-change: transform;
+  user-select: none;
+}
+
+.zine-page-project-03 .rb-expand-frame { background: #0a0a09; }
+.zine-page-project-03 .rb-expand-media { object-fit: contain; }
+
+.rb-expand-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(14, 24, 26, 0.68) 0%,
+    rgba(14, 24, 26, 0.08) 50%,
+    rgba(14, 24, 26, 0.25) 100%
+  );
+  pointer-events: none;
+}
+
+.rb-expand-overlay {
+  position: absolute;
+  left: clamp(20px, 4vw, 40px);
+  right: clamp(20px, 4vw, 40px);
+  bottom: clamp(22px, 4vw, 40px);
+  z-index: 2;
+  color: #ffffff;
+  max-width: 44em;
+  will-change: opacity, transform;
+}
+
+.rb-expand-overlay.is-badge-only {
+  top: calc(var(--clip-y, 0%) + clamp(16px, 2.4vw, 24px));
+  left: calc(var(--clip-x, 0%) + clamp(18px, 2.8vw, 28px));
+  bottom: auto;
+  right: auto;
+}
+
+.rb-expand-kicker {
+  display: inline-block;
+  padding: 7px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: rgba(22, 22, 20, 0.72);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  color: #ffffff;
+  font: 500 11px/1 var(--zine-mono);
+  letter-spacing: 0.08em;
+  box-shadow: 0 10px 24px -10px rgba(18, 20, 24, 0.28);
+}
+
+.rb-expand-hint {
+  position: absolute;
+  bottom: 28px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 3;
+  padding: 7px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  background: rgba(22, 22, 20, 0.54);
+  backdrop-filter: blur(12px);
+  color: rgba(255, 255, 255, 0.92);
+  font: 500 11.5px/1 var(--font-ui);
+  letter-spacing: 0.04em;
+  pointer-events: none;
+}
+
+/* =========================================================================
+   8. Subtle Bottom Spatial Mist (GradualBlur-inspired calm edge)
+   ========================================================================= */
+.zine-bottom-mist {
+  position: sticky;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 36px;
+  margin-top: -36px;
+  background: linear-gradient(to top, rgba(244, 244, 241, 0.85) 0%, rgba(244, 244, 241, 0) 100%);
+  pointer-events: none;
+  z-index: 15;
+}
+
+@media (max-width: 780px), (pointer: coarse) {
+  .rb-float-char,
+  .rb-reveal-piece,
+  .rb-expand-frame,
+  .rb-expand-media,
+  .rb-expand-overlay {
+    will-change: auto;
+  }
+  .rb-expand-kicker {
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    background: rgba(22, 22, 20, 0.84);
+  }
+}
+
+@media (max-width: 780px) {
+  .rb-expand-track { height: auto !important; }
+  .rb-expand-stage {
+    position: relative;
+    top: 0 !important;
+    height: auto !important;
+    padding-block: 0;
+  }
+  .rb-expand-frame {
+    aspect-ratio: 16 / 10;
+    clip-path: none !important;
+  }
+  .rb-expand-overlay { opacity: 1 !important; transform: none !important; }
+  .rb-expand-hint { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pd-editorial.is-zine .is-rb-pending {
+    opacity: 1;
+    transform: none;
+    filter: none;
+  }
+  .rb-expand-track,
+  .rb-expand-stage {
+    height: auto !important;
+    position: relative !important;
+    top: 0 !important;
+  }
+  .rb-expand-frame { aspect-ratio: 16 / 9; clip-path: none !important; }
+  .rb-expand-overlay { opacity: 1 !important; transform: none !important; }
+  .rb-expand-hint { display: none; }
+}

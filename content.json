@@ -1,0 +1,758 @@
+{
+  "site": {
+    "name": "金昊天",
+    "role": "UI / UX 设计师",
+    "tagline": "把复杂的信息整理成清晰、可操作的界面。"
+  },
+  "cards": [
+    {
+      "id": "about",
+      "title": "关于我",
+      "english": "ABOUT ME",
+      "accent": "#95613c",
+      "art": "assets/personal/figures-3d/about.webp",
+      "number": "01",
+      "kicker": "UI / UX 设计师",
+      "summary": "我关注用户如何找到关键信息、顺利完成操作。做过移动端改版、运营视觉和多终端界面设计，也会用 AI 辅助把设计方案做成可运行的原型。",
+      "detail": {
+        "title": "金昊天 · UI / UX 设计师",
+        "label": "UI / UX 设计师",
+        "facts": [
+          {
+            "label": "专业背景",
+            "value": "视觉传达设计"
+          },
+          {
+            "label": "工作方向",
+            "value": "移动端 UI / UX"
+          },
+          {
+            "label": "原型实践",
+            "value": "AI 辅助前端"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "label": "体验设计",
+          "title": "理清信息和操作路径",
+          "body": "从用户反馈和核心任务入手，梳理页面层级，把关键内容和操作放到用户容易找到的位置。"
+        },
+        {
+          "label": "视觉设计",
+          "title": "把视觉方向落实到组件",
+          "body": "参与字体、色彩、图标和组件规范梳理，也负责活动页面与 Banner 等运营视觉，在不同场景里保持品牌识别。"
+        },
+        {
+          "label": "设计与实现",
+          "title": "用可运行的原型验证交互",
+          "body": "用 AI 辅助搭建界面组件、还原视觉样式、实现交互逻辑，把设计稿里的操作变成可以试用的原型。"
+        },
+        {
+          "label": "设计工具",
+          "title": "从界面设计到动效",
+          "body": "使用 Figma、Photoshop、Illustrator 和 After Effects，覆盖 UI、视觉、动效、IP 和平面设计。"
+        }
+      ],
+      "links": [
+        {
+          "label": "看项目案例",
+          "cardId": "projects"
+        },
+        {
+          "label": "联系我",
+          "cardId": "contact"
+        }
+      ],
+      "print": {
+        "word": "Hello!",
+        "title": "关于我",
+        "enamel": "#8d5a12",
+        "paper": "#ffd368",
+        "field": "#ef8a4b"
+      },
+      "preview": {
+        "summary": "金昊天，UI / UX 设计师。关注移动端产品中，用户如何找到关键信息并顺利完成操作。",
+        "topics": [
+          "移动端体验设计",
+          "交互原型与验证"
+        ]
+      },
+      "editorial": {
+        "title": "金昊天",
+        "tools": ["Figma", "Photoshop", "Illustrator", "After Effects"],
+        "lead": "我是 UI / UX 设计师，关注移动端产品中的信息层级和操作路径。我的工作涵盖产品改版、品牌视觉和多终端界面，也会把设计方案做成能实际操作的原型。",
+        "sections": [
+          {
+            "title": "从用户任务出发",
+            "body": "根据用户反馈和核心任务梳理信息结构，再把结果落实到页面层级、交互流程和组件。视觉设计涵盖字体、色彩、图标、运营页面与 Banner。"
+          },
+          {
+            "title": "把设计做成原型",
+            "body": "在 Figma 中构建界面方案，用可运行的前端原型验证操作。Photoshop、Illustrator 和 After Effects 则用于视觉素材、IP 与动效制作。",
+            "image": "assets/personal/cases/project-01/49.webp",
+            "imageAlt": "粤语学习通作品集中的移动端界面与流程示意",
+            "imageWidth": 1920,
+            "imageHeight": 1342
+          }
+        ]
+      }
+    },
+    {
+      "id": "education",
+      "title": "教育经历",
+      "english": "EDUCATION",
+      "accent": "#617a68",
+      "art": "assets/personal/figures-3d/education.webp",
+      "number": "02",
+      "kicker": "天津职业技术师范大学",
+      "summary": "在天津职业技术师范大学学习视觉传达设计，完成本科学业。",
+      "editorial": {
+        "title": "教育经历",
+        "courses": ["文字与版式", "品牌形象策划", "交互技术", "UI 设计", "包装设计"],
+        "lead": "我在天津职业技术师范大学学习视觉传达设计。从版式、色彩与视觉叙事出发，把同一套设计语言延展到界面、动效和原创 IP。",
+        "sections": [
+          {
+            "title": "天津职业技术师范大学",
+            "body": "学校于 1979 年成立，以培养职业教育师资为主要办学任务，由教育部、人力资源和社会保障部与天津市人民政府共建。"
+          },
+          {
+            "title": "视觉传达设计",
+            "body": "学校本科招生网将该专业列为艺术学院的师范类专业，培养方向结合视觉传达设计与职业教育教学。公开课程包括文字与版式、品牌形象策划、交互技术、UI 设计和包装设计。"
+          },
+          {
+            "title": "设计竞赛",
+            "body": "全国大学生广告艺术大赛市级三等奖。"
+          }
+        ],
+        "sources": [
+          {
+            "label": "学校概况 · 天津职业技术师范大学",
+            "url": "https://www.tute.edu.cn/xxgk/xxjj.htm"
+          },
+          {
+            "label": "视觉传达设计 · 本科招生信息网",
+            "url": "https://zb.tute.edu.cn/info/1351/1931.htm"
+          }
+        ]
+      },
+      "detail": {
+        "title": "视觉传达设计",
+        "label": "教育经历",
+        "facts": [
+          {
+            "label": "学校",
+            "value": "天津职业技术师范大学"
+          },
+          {
+            "label": "专业",
+            "value": "视觉传达设计"
+          },
+          {
+            "label": "学历",
+            "value": "本科"
+          },
+          {
+            "label": "时间",
+            "value": "2022.06 – 2026.06"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "label": "设计方向",
+          "title": "视觉与界面",
+          "body": "从视觉传达延伸到 UI、动效、IP 和平面设计，关注同一套视觉语言如何应用在不同媒介上。"
+        },
+        {
+          "label": "设计获奖",
+          "title": "全国大学生广告艺术大赛",
+          "body": "市级三等奖。"
+        }
+      ],
+      "links": [],
+      "print": {
+        "word": "Study.",
+        "title": "教育经历",
+        "enamel": "#2259a3",
+        "paper": "#b8ddf2",
+        "field": "#67abd4"
+      },
+      "preview": {
+        "summary": "在天津职业技术师范大学完成视觉传达设计本科学习，探索视觉语言在界面中的应用。",
+        "topics": [
+          "视觉传达设计 · 本科",
+          "2022.06 — 2026.06"
+        ]
+      }
+    },
+    {
+      "id": "experience",
+      "title": "工作经历",
+      "english": "EXPERIENCE",
+      "accent": "#506e79",
+      "art": "assets/personal/figures-3d/experience.webp",
+      "number": "03",
+      "kicker": "移动端改版与设计规范",
+      "summary": "两段经历覆盖移动端改版、运营视觉、组件规范和跨团队协作。",
+      "detail": {
+        "title": "工作经历",
+        "label": "UI / UX 设计经历"
+      },
+      "sections": [
+        {
+          "title": "上海坤汀网络科技有限公司",
+          "body": "参与 App 设计与改版，负责部分核心页面的视觉和交互优化。",
+          "items": [
+            "梳理信息层级与操作流程，让核心服务更易找到。",
+            "负责运营活动与 Banner 的视觉设计，兼顾品牌调性和交付效率。",
+            "用 AI 辅助探索创意和制作交互原型，参与评审并与产品、开发协作推进落地。"
+          ],
+          "period": "2026.06 – 2026.10"
+        },
+        {
+          "title": "北京互联阿那亚科技有限公司",
+          "body": "参与产品规划与创意讨论，重构界面信息布局并优化操作流程。",
+          "items": [
+            "参与 UI 视觉风格与标准的建立，完成部分界面及图标设计。",
+            "输出多终端界面，参与组件规范制定与可复用组件设计。"
+          ],
+          "period": "2025.06 – 2025.09"
+        }
+      ],
+      "links": [
+        {
+          "label": "粤语学习通 App 改版",
+          "cardId": "project-01"
+        },
+        {
+          "label": "阿那亚 App 迭代",
+          "cardId": "project-02"
+        }
+      ],
+      "print": {
+        "word": "Work.",
+        "title": "工作经历",
+        "enamel": "#912f4c",
+        "paper": "#ffad8f",
+        "field": "#ef765e"
+      },
+      "preview": {
+        "summary": "两段设计经历，覆盖移动端产品改版、运营视觉和组件规范。",
+        "topics": [
+          "上海坤汀网络科技有限公司",
+          "北京互联阿那亚科技有限公司"
+        ]
+      },
+      "editorial": {
+        "lead": "两段 UI / UX 设计经历，覆盖 App 改版、运营视觉、多终端界面和组件规范。",
+        "sections": [
+          {
+            "title": "上海坤汀网络科技有限公司",
+            "body": "参与 App 设计与改版，负责部分核心页面的视觉和交互优化。",
+            "items": [
+              "梳理信息层级与操作流程，让核心服务更易找到。",
+              "负责运营活动与 Banner 的视觉设计，兼顾品牌调性和交付效率。",
+              "用 AI 辅助探索创意和制作交互原型，参与评审并与产品、开发协作推进落地。"
+            ],
+            "period": "2026.06 – 2026.10"
+          },
+          {
+            "title": "北京互联阿那亚科技有限公司",
+            "body": "参与产品规划与创意讨论，重构界面信息布局并优化操作流程。",
+            "items": [
+              "参与 UI 视觉风格与标准的建立，完成部分界面及图标设计。",
+              "输出多终端界面，参与组件规范制定与可复用组件设计。"
+            ],
+            "period": "2025.06 – 2025.09"
+          },
+          {
+            "title": "界面与组件",
+            "body": "阿那亚 App 案例展示了图标风格、界面布局和设计规范在实际页面中的应用。",
+            "image": "assets/personal/cases/project-02/10.webp",
+            "imageAlt": "阿那亚 App 结构与图标展示页",
+            "imageWidth": 1920,
+            "imageHeight": 1826
+          }
+        ]
+      }
+    },
+    {
+      "id": "projects",
+      "title": "项目经历",
+      "english": "PROJECT INDEX",
+      "accent": "#8a5b4e",
+      "art": "assets/personal/figures-3d/projects.webp",
+      "number": "04",
+      "kicker": "两个 App 案例与个人实践",
+      "summary": "三个项目分别展示粤语学习通的产品改版、阿那亚 App 的体验迭代，以及布起眼的角色与视觉设计。",
+      "detail": {
+        "title": "项目索引",
+        "label": "项目经历"
+      },
+      "sections": [],
+      "links": [
+        {
+          "label": "粤语学习通 App 改版",
+          "caption": "2026.07 – 2026.09 · 用户调研 → 信息层级 → 设计规范",
+          "cardId": "project-01"
+        },
+        {
+          "label": "阿那亚 App 迭代",
+          "caption": "2025.06 – 2025.08 · 品牌视觉与核心预订路径",
+          "cardId": "project-02"
+        },
+        {
+          "label": "布起眼 IP 设计",
+          "caption": "角色设定、形象延展与场景应用",
+          "cardId": "project-03"
+        }
+      ],
+      "print": {
+        "word": "Index.",
+        "title": "项目经历",
+        "enamel": "#633ca3",
+        "paper": "#d4d7fa",
+        "field": "#9f9ed8"
+      },
+      "preview": {
+        "summary": "从学习工具到旅居服务，再到原创角色，三个案例记录了不同类型的设计实践。",
+        "topics": [
+          "粤语学习通 · 阿那亚 App",
+          "布起眼 IP 设计"
+        ]
+      },
+      "editorial": {
+        "lead": "粤语学习通、阿那亚 App 和布起眼 IP 分别对应学习工具、旅居服务和原创角色三个方向。",
+        "sections": [
+          {
+            "title": "粤语学习通",
+            "body": "以移动端粤语学习场景为起点，梳理发音练习与课程之间的关系，并通过交互原型呈现关键操作。",
+            "image": "assets/personal/cases/project-01/49.webp",
+            "imageAlt": "粤语学习通的页面与操作流程示意",
+            "imageWidth": 1920,
+            "imageHeight": 1342
+          },
+          {
+            "title": "阿那亚 App",
+            "body": "围绕用户如何发现活动和使用服务调整界面信息层级，同时梳理视觉与组件规范。",
+            "image": "assets/personal/cases/project-02/13.webp",
+            "imageAlt": "阿那亚项目作品集中的海边礼堂",
+            "imageWidth": 1920,
+            "imageHeight": 896
+          },
+          {
+            "title": "布起眼 IP 设计",
+            "body": "从角色的比例、表情和辨识特征出发，建立可延展到不同场景的视觉形象。",
+            "image": "assets/personal/cases/project-03/125.webp",
+            "imageAlt": "布起眼 IP 设计作品集封面",
+            "imageWidth": 1920,
+            "imageHeight": 1173
+          }
+        ]
+      }
+    },
+    {
+      "id": "project-01",
+      "title": "精选项目 01",
+      "english": "SELECTED WORK 01",
+      "accent": "#506777",
+      "art": "assets/personal/figures-3d/project-01.webp",
+      "number": "05",
+      "kicker": "粤语学习通 App 改版",
+      "detail": {
+        "title": "粤语学习通 App 改版",
+        "prototype": "prototypes/yue-learning",
+        "gallery": {
+          "directory": "assets/personal/cases/project-01",
+          "startPage": 30,
+          "width": 1920,
+          "heights": [
+            2922,
+            1552,
+            2391,
+            1688,
+            1369,
+            1207,
+            716,
+            1194,
+            1632,
+            1602,
+            1182,
+            1173,
+            1458,
+            1293,
+            1764,
+            3139,
+            1388,
+            1286,
+            1827,
+            1342,
+            1829,
+            1876,
+            1772,
+            3039,
+            2490,
+            1669,
+            1538,
+            505,
+            1196,
+            1317,
+            1577,
+            1232,
+            1549,
+            1424,
+            1743,
+            1461,
+            1781,
+            1493,
+            1917,
+            1458,
+            2154,
+            2667,
+            2236,
+            1739,
+            1197,
+            1420,
+            1162,
+            2210,
+            2090,
+            1844,
+            1664,
+            2033,
+            1589,
+            2461,
+            1760,
+            1181,
+            2056,
+            944,
+            2787,
+            2014,
+            1454,
+            1658,
+            2278,
+            2081,
+            1325,
+            2178,
+            1908,
+            1458,
+            1997,
+            1889,
+            1386,
+            2114,
+            3506,
+            2368,
+            1605,
+            1604,
+            1820,
+            1875,
+            1387,
+            2072,
+            2197,
+            1377,
+            3133,
+            1332,
+            1429,
+            1746,
+            1736,
+            1461,
+            1569,
+            1004,
+            1540,
+            1476,
+            1986,
+            3695,
+            1039
+          ],
+          "format": "webp"
+        }
+      },
+      "links": [
+        {
+          "label": "返回项目索引",
+          "cardId": "projects"
+        },
+        {
+          "label": "下一个案例 · 阿那亚",
+          "cardId": "project-02"
+        }
+      ],
+      "print": {
+        "word": "Canto!",
+        "title": "粤语学习通",
+        "enamel": "#b88c3a",
+        "paper": "#edd9b4",
+        "field": "#f1cb77",
+        "finish": "champagne"
+      },
+      "preview": {
+        "summary": "围绕粤语发音与课程学习展开的移动端改版，收录设计过程和可操作的原型。",
+        "topics": [
+          "发音学习与跟读",
+          "界面设计 · 交互原型"
+        ]
+      },
+      "editorial": {
+        "title": "粤语学习通",
+        "color": "#efa99b",
+        "lead": "这次 App 改版围绕粤语发音和课程学习展开。我希望让用户看清下一步练什么，也能在同一条路径里听示范和跟读。",
+        "sections": [
+          {
+            "title": "理清学习路径",
+            "body": "从课程入口到练习页，将课程信息、学习任务与操作反馈放在相应的流程节点，让首次使用者更容易找到起点。",
+            "image": "assets/personal/cases/project-01/49.webp",
+            "imageAlt": "粤语学习通的学习任务与移动端页面流程",
+            "imageWidth": 1920,
+            "imageHeight": 1342
+          },
+          {
+            "title": "把发音练习做成可操作的界面",
+            "body": "用原型串起发音示范、听音和跟读流程，方便在评审时逐步检查信息提示和界面反馈。",
+            "image": "assets/personal/cases/project-01/54.webp",
+            "imageAlt": "粤语学习通的学习界面和界面信息布局",
+            "imageWidth": 1920,
+            "imageHeight": 2490
+          }
+        ]
+      }
+    },
+    {
+      "id": "project-02",
+      "title": "精选项目 02",
+      "english": "SELECTED WORK 02",
+      "accent": "#805660",
+      "art": "assets/personal/figures-3d/project-02.webp",
+      "number": "06",
+      "kicker": "阿那亚 App 迭代",
+      "detail": {
+        "title": "阿那亚 App 迭代",
+        "prototype": "prototypes/aranya",
+        "gallery": {
+          "directory": "assets/personal/cases/project-02",
+          "startPage": 4,
+          "width": 1920,
+          "heights": [
+            3339,
+            3159,
+            1175,
+            2133,
+            2351,
+            1918,
+            1826,
+            1520,
+            2212,
+            896,
+            2295,
+            1182,
+            1543,
+            3970,
+            1530,
+            2443,
+            1495,
+            2095,
+            2011,
+            2580,
+            1759,
+            2154,
+            1692,
+            2998,
+            1349,
+            1290
+          ],
+          "format": "webp"
+        }
+      },
+      "links": [
+        {
+          "label": "返回项目索引",
+          "cardId": "projects"
+        },
+        {
+          "label": "下一个案例 · 布起眼",
+          "cardId": "project-03"
+        }
+      ],
+      "print": {
+        "word": "Coast.",
+        "title": "阿那亚 App",
+        "enamel": "#116c68",
+        "paper": "#a9d8dc",
+        "field": "#4fa4b9"
+      },
+      "preview": {
+        "summary": "面向旅居场景的 App 体验迭代，从活动发现到服务入口，梳理用户的浏览路径。",
+        "topics": [
+          "旅居服务与活动发现",
+          "界面设计 · 交互原型"
+        ]
+      },
+      "editorial": {
+        "lead": "围绕阿那亚的旅居体验梳理 App 信息，重点关注用户如何从首页发现感兴趣的内容，再找到需要的活动与服务。",
+        "sections": [
+          {
+            "title": "让活动和服务更容易找到",
+            "body": "梳理首页、内容列表和服务入口，把活动推荐与实用功能分配到清楚的浏览层级。",
+            "image": "assets/personal/cases/project-02/14.webp",
+            "imageAlt": "阿那亚 App 首页结构与界面方案",
+            "imageWidth": 1920,
+            "imageHeight": 2295
+          },
+          {
+            "title": "把视觉规范应用到真实内容",
+            "body": "从字体、色彩、图标和信息卡片入手，梳理界面的一致性。页面图展示了图像内容和说明如何在同一套版式中呈现。",
+            "image": "assets/personal/cases/project-02/16.webp",
+            "imageAlt": "阿那亚 App 的精选内容展示板",
+            "imageWidth": 1920,
+            "imageHeight": 1543
+          }
+        ]
+      }
+    },
+    {
+      "id": "project-03",
+      "title": "精选项目 03",
+      "english": "SELECTED WORK 03",
+      "accent": "#577564",
+      "art": "assets/personal/figures-3d/project-03.webp",
+      "number": "07",
+      "kicker": "布起眼 IP 设计",
+      "detail": {
+        "title": "布起眼 IP 设计",
+        "gallery": {
+          "directory": "assets/personal/cases/project-03",
+          "startPage": 125,
+          "width": 1920,
+          "heights": [
+            1173,
+            2264,
+            1464,
+            1322,
+            1098,
+            1313,
+            2095,
+            1101,
+            2703,
+            5322,
+            2095,
+            1752,
+            1769,
+            3648,
+            4122,
+            1919
+          ],
+          "format": "webp"
+        }
+      },
+      "links": [
+        {
+          "label": "返回项目索引",
+          "cardId": "projects"
+        }
+      ],
+      "print": {
+        "word": "Peel!",
+        "title": "布起眼 IP 设计",
+        "enamel": "#a34921",
+        "paper": "#fcbe77",
+        "field": "#fb8c55"
+      },
+      "preview": {
+        "summary": "从半垂的眼睛到标志性的金色铃铛，展示原创角色布起眼的形象设定与视觉延展。",
+        "topics": [
+          "角色设定与三视图",
+          "IP 视觉应用"
+        ]
+      },
+      "editorial": {
+        "title": "布起眼",
+        "english": "Buqiyan",
+        "profile": [
+          { "label": "类型", "value": "原创猫咪 IP" },
+          { "label": "眼睛", "value": "半垂" },
+          { "label": "耳朵", "value": "深色" },
+          { "label": "标志", "value": "金色铃铛" }
+        ],
+        "expressions": [
+          { "label": "兴奋", "image": "assets/personal/pack/excited-cutout.webp" },
+          { "label": "不爽", "image": "assets/personal/pack/grumpy-cutout.webp" },
+          { "label": "得意", "image": "assets/personal/pack/smirk-cutout.webp" },
+          { "label": "惊讶", "image": "assets/personal/pack/surprised-cutout.webp" }
+        ],
+        "lead": "布起眼是一套原创猫咪 IP。半垂的眼睛、深色耳朵和金色铃铛构成角色的识别特征，表情和动作则决定它在不同场景里的性格。",
+        "sections": [
+          {
+            "title": "建立角色识别",
+            "body": "通过正面、侧面和背面的设定明确角色比例与轮廓，同时对照不同角度保留关键细节。",
+            "image": "assets/personal/cases/project-03/128.webp",
+            "imageAlt": "布起眼角色设定与三视图",
+            "imageWidth": 1920,
+            "imageHeight": 1322
+          },
+          {
+            "title": "把角色带进不同场景",
+            "body": "动作与姿态的变化让布起眼适用于不同叙事场景。这套作品集卡牌也沿用了同一角色设定。",
+            "image": "assets/personal/cases/project-03/132.webp",
+            "imageAlt": "布起眼的动作与场景延展",
+            "imageWidth": 1920,
+            "imageHeight": 1101
+          }
+        ]
+      }
+    },
+    {
+      "id": "contact",
+      "title": "保持联系",
+      "english": "LET’S CONNECT",
+      "accent": "#90665f",
+      "art": "assets/personal/figures-3d/contact.webp",
+      "number": "08",
+      "kicker": "设计岗位与项目交流",
+      "summary": "欢迎联系我交流 UI / UX 设计岗位、移动端产品体验或设计与前端原型实践。",
+      "detail": {
+        "title": "保持联系",
+        "label": "金昊天 · UI / UX 设计师",
+        "facts": [
+          {
+            "label": "邮箱",
+            "value": "1516478353@qq.com"
+          }
+        ]
+      },
+      "sections": [],
+      "links": [
+        {
+          "label": "发邮件给我",
+          "url": "mailto:1516478353@qq.com"
+        },
+        {
+          "label": "查看项目",
+          "cardId": "projects"
+        }
+      ],
+      "print": {
+        "word": "Ping!",
+        "title": "保持联系",
+        "enamel": "#4f681f",
+        "paper": "#d3e6a4",
+        "field": "#94bd76"
+      },
+      "preview": {
+        "summary": "欢迎交流 UI / UX 岗位、移动端产品设计，以及将设计做成可运行原型的实践。",
+        "topics": [
+          "金昊天 · UI / UX 设计师",
+          "1516478353@qq.com"
+        ]
+      },
+      "editorial": {
+        "lead": "我是金昊天。欢迎就 UI / UX 设计岗位、移动端产品体验和交互原型联系我。",
+        "topics": ["UI / UX 设计岗位", "产品改版", "界面与组件设计", "运营视觉", "可试用的交互原型"],
+        "sections": [
+          {
+            "title": "可以聊什么",
+            "body": "产品改版、界面与组件设计、运营视觉，或把设计方案做成可以试用的原型。"
+          }
+        ]
+      }
+    }
+  ]
+}

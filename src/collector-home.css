@@ -1,0 +1,817 @@
+/* Minimal Spatial Gallery — Unified Homepage Header, Studio Stage & 8 Sculptural Cards */
+
+:root,
+html[data-studio-light="day"] {
+  --home-bg: #f3f3f0;
+  --home-surface: rgba(255, 255, 255, 0.8);
+  --home-surface-solid: #ffffff;
+  --home-ink: #161614;
+  --home-muted: #6f6e69;
+  --home-subtle: rgba(22, 22, 20, 0.08);
+  --home-hairline: rgba(22, 22, 20, 0.11);
+  --home-specular: rgba(255, 255, 255, 0.92);
+  --home-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Consolas, monospace;
+  --home-serif: "Noto Serif SC", Georgia, "Songti SC", serif;
+  --active-paper: #e6dcc4;
+  --active-enamel: #5a5852;
+  --stage-bg: var(--home-bg);
+  --ui-black: #161614;
+  --focus-ring: #161614;
+}
+
+/* Calm architectural studio light canvas (zero dots, zero noise clutter) */
+.personal-backdrop {
+  background-color: var(--home-bg);
+  background-image:
+    radial-gradient(ellipse 76% 54% at 50% 34%, rgba(255, 255, 255, 0.92) 0%, rgba(246, 246, 243, 0.5) 56%, transparent 100%),
+    radial-gradient(ellipse 52% 38% at 50% 82%, color-mix(in srgb, var(--active-paper, #e6dcc4) 16%, transparent) 0%, transparent 72%);
+  transition: background-image 480ms ease;
+}
+
+/* =========================================================================
+   Floating Minimal Spatial Top Header (No Heavy Full-Width Black Bar)
+   ========================================================================= */
+.personal-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 76px;
+  padding: 0 clamp(20px, 4.5vw, 56px);
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 16px;
+  z-index: 30;
+  background: transparent;
+  border-bottom: 0;
+  box-sizing: border-box;
+  pointer-events: none;
+}
+
+.personal-header > * {
+  pointer-events: auto;
+}
+
+.header-brand-group {
+  grid-column: 1;
+  justify-self: start;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.personal-logo {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  color: var(--home-ink);
+  min-height: 40px;
+}
+
+.personal-logo .dodge-field {
+  height: 40px;
+  padding: 16px 24px;
+  margin: -16px -24px;
+}
+
+.logo-wordmark {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+/* Restrained monochrome mark instead of bright cartoon purple */
+.logo-mascot {
+  width: 20px;
+  height: 18px;
+  margin-left: 1px;
+  filter: grayscale(1) brightness(0.18);
+  opacity: 0.86;
+  transition: opacity 220ms ease, transform 260ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.personal-logo:hover .logo-mascot {
+  opacity: 1;
+  transform: translateY(-1px);
+}
+
+.header-serial {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  border: 1px solid var(--home-hairline);
+  background: rgba(255, 255, 255, 0.68);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  color: var(--home-muted);
+  font: 500 11px/1 var(--home-mono);
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+  box-shadow: inset 0 1px 0 var(--home-specular), 0 4px 14px -6px rgba(20, 22, 26, 0.08);
+}
+
+.header-serial::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--active-enamel, #5a5852);
+  opacity: 0.72;
+  transition: background-color 280ms ease;
+}
+
+/* Center Floating Frosted Glass Capsule (RubberSegment) */
+.collection-nav {
+  grid-column: 2;
+  position: static;
+  transform: none;
+  justify-self: center;
+  display: inline-flex;
+  align-items: center;
+}
+
+.collection-nav .rubber-segment {
+  --rs-track: rgba(255, 255, 255, 0.76);
+  --rs-thumb: #161614;
+  --rs-ink: #575651;
+  --rs-ink-active: #ffffff;
+  --rs-radius: 999px;
+  --rs-thumb-radius: 999px;
+  --rs-inset: 4px;
+  --rs-font: 13px;
+  --header-slot-pad: 18px;
+  background: rgba(255, 255, 255, 0.74) !important;
+  backdrop-filter: blur(22px) saturate(160%);
+  -webkit-backdrop-filter: blur(22px) saturate(160%);
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  box-shadow:
+    0 0 0 1px rgba(22, 22, 20, 0.06),
+    0 12px 32px -12px rgba(20, 22, 26, 0.14),
+    inset 0 1px 0 rgba(255, 255, 255, 0.95);
+  border-radius: 999px;
+}
+
+.collection-nav .rubber-segment__item {
+  height: 34px;
+  font-weight: 550;
+  letter-spacing: 0.01em;
+}
+
+/* Right Minimal Frosted Utility Switch */
+.header-utility {
+  grid-column: 3;
+  justify-self: end;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.header-sfx-label {
+  font: 500 10.5px/1 var(--home-mono);
+  letter-spacing: 0.14em;
+  color: var(--home-muted);
+}
+
+#soundControl {
+  min-height: 36px;
+}
+
+.squish-switch__track {
+  --ss-track: rgba(22, 22, 20, 0.08);
+  --ss-track-on: #161614;
+  box-shadow: inset 0 0 0 1px rgba(22, 22, 20, 0.1), 0 4px 12px -4px rgba(20, 22, 26, 0.08);
+}
+
+.squish-switch__thumb {
+  box-shadow: 0 2px 6px rgba(20, 22, 26, 0.16);
+  color: var(--home-ink);
+}
+
+.squish-switch[data-on] .squish-switch__thumb {
+  background: #ffffff !important;
+  color: #161614;
+}
+
+/* =========================================================================
+   Quiet Architectural Stage Headings
+   ========================================================================= */
+.pack-intro {
+  top: clamp(82px, 10vh, 108px);
+}
+
+.intro-edition-pill {
+  display: inline-block;
+  margin-bottom: 12px;
+  padding: 0;
+  border: 0;
+  background: none;
+  box-shadow: none;
+  color: var(--home-muted);
+  font: 500 11px/1.2 var(--home-mono);
+  letter-spacing: 0.18em;
+}
+
+.pack-intro h1 {
+  font-weight: 620;
+  font-size: clamp(28px, 3.4vw, 40px);
+  letter-spacing: -0.025em;
+  color: var(--home-ink);
+}
+
+.pack-intro h1 span {
+  color: var(--home-muted);
+}
+
+.collection-heading {
+  top: clamp(84px, 11vh, 114px);
+}
+
+.collection-heading h1 {
+  font: 620 clamp(28px, min(4.6vh, 4.8vw), 46px)/1.14 var(--font-display);
+  letter-spacing: -0.035em;
+  color: var(--home-ink);
+}
+
+/* Quiet editorial italic subtitle instead of loud cartoon script */
+.pack-intro .neon-subtitle,
+.collection-heading .neon-subtitle {
+  margin-top: 6px;
+  color: var(--home-muted);
+  font: italic 400 clamp(16px, 2vw, 22px)/1.3 var(--home-serif);
+  letter-spacing: 0.01em;
+  filter: none;
+  background: none;
+  -webkit-text-fill-color: currentColor;
+  -webkit-text-stroke: 0;
+  transition: color 300ms ease;
+}
+
+/* =========================================================================
+   Spatial Floating Bottom Controls (No Hard Black Offset Shadows)
+   ========================================================================= */
+.open-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 46px;
+  padding: 0 22px 0 24px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 999px;
+  background: #161614;
+  color: #ffffff;
+  font: 550 13.5px/1 var(--font-ui);
+  letter-spacing: 0.04em;
+  box-shadow: 0 14px 32px -10px rgba(22, 22, 20, 0.34), 0 2px 6px rgba(22, 22, 20, 0.1);
+  transition: transform 240ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 240ms ease, background-color 200ms ease;
+}
+
+.open-button:hover {
+  background: #272724;
+  color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 18px 36px -10px rgba(22, 22, 20, 0.42);
+}
+
+.open-button span {
+  width: 22px;
+  height: 22px;
+  margin-left: 0;
+  background: rgba(255, 255, 255, 0.16);
+  color: #ffffff;
+  font-size: 12px;
+  transition: transform 240ms cubic-bezier(0.16, 1, 0.3, 1), background-color 200ms ease;
+}
+
+.open-button:hover span {
+  background: rgba(255, 255, 255, 0.28);
+  transform: translate(1px, -1px);
+}
+
+.orbit-controls {
+  gap: 4px;
+  padding: 4px 7px;
+  background: rgba(255, 255, 255, 0.74);
+  backdrop-filter: blur(22px) saturate(160%);
+  -webkit-backdrop-filter: blur(22px) saturate(160%);
+  border: 1px solid rgba(255, 255, 255, 0.88);
+  border-radius: 999px;
+  box-shadow:
+    0 0 0 1px rgba(22, 22, 20, 0.06),
+    0 12px 30px -12px rgba(20, 22, 26, 0.14),
+    inset 0 1px 0 rgba(255, 255, 255, 0.96);
+}
+
+.orbit-arrow {
+  width: 34px;
+  height: 34px;
+  color: var(--home-ink);
+  font-size: 15px;
+  font-weight: 500;
+  border-radius: 50%;
+  transition: background-color 180ms ease, transform 200ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.orbit-arrow:hover {
+  background: rgba(22, 22, 20, 0.06);
+  color: var(--home-ink);
+}
+
+.orbit-dot {
+  width: clamp(16px, 1.8vw, 22px);
+  height: 34px;
+}
+
+.orbit-dot::before {
+  width: 4px;
+  height: 4px;
+  background: rgba(22, 22, 20, 0.22);
+  transition: width 260ms cubic-bezier(0.16, 1, 0.3, 1), background-color 220ms ease;
+}
+
+.orbit-dot[aria-current="true"]::before {
+  width: 18px;
+  height: 4px;
+  background: #161614;
+  border-radius: 999px;
+}
+
+.repack-button {
+  left: clamp(20px, 4.5vw, 56px);
+  min-height: 40px;
+  padding: 0 15px;
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  color: var(--home-muted);
+  font: 500 12px/1 var(--font-ui);
+  box-shadow:
+    0 0 0 1px rgba(22, 22, 20, 0.06),
+    0 8px 22px -10px rgba(20, 22, 26, 0.12);
+  transition: transform 220ms cubic-bezier(0.16, 1, 0.3, 1), color 180ms ease, background-color 180ms ease;
+}
+
+.repack-button:hover {
+  background: rgba(255, 255, 255, 0.96);
+  color: var(--home-ink);
+  transform: translateY(-1px);
+}
+
+/* =========================================================================
+   8 Sculptural Matte-Porcelain & Frosted-Glass Exhibition Cards
+   ========================================================================= */
+.doodle-card.print-card {
+  --card-line-width: 1px;
+  --card-ink: rgba(22, 22, 20, 0.1);
+  --card-outline: 1px solid rgba(22, 22, 20, 0.1);
+}
+
+/* Spatial depth hierarchy: side cards recede subtly; focal/hovered card steps forward */
+body[data-phase="browsing"] .orbit-card-layer .doodle-card.print-card:not(.orbit-selected):not(.hovered) .card-face {
+  filter: saturate(0.82) brightness(0.975);
+}
+
+body[data-phase="browsing"] .orbit-card-layer .doodle-card.print-card:is(.orbit-selected, .hovered) .card-face {
+  filter: none;
+}
+
+/* Porcelain frosted-glass shell with 1px specular white inner rim */
+.doodle-card.print-card .card-face {
+  --enamel: var(--plate-enamel, #4a4a46);
+  --rim-color: rgba(22, 22, 20, 0.08);
+  color: var(--home-ink);
+  background:
+    radial-gradient(ellipse 85% 60% at 50% 0%, rgba(255, 255, 255, 0.96) 0%, rgba(255, 255, 255, 0.4) 60%, transparent 100%),
+    linear-gradient(160deg, #ffffff 0%, #f8f8f5 58%, color-mix(in srgb, var(--plate-paper) 12%, #f2f2ee) 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.98),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.65);
+  transition: filter 320ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Whisper-thin 1px architectural hairline border */
+.doodle-card.print-card .card-face::after {
+  border: 1px solid rgba(22, 22, 20, 0.09);
+  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.85);
+}
+
+.doodle-card.print-card .card-edge {
+  background: #deded9;
+}
+
+/* Soft, wide ambient studio shadow instead of harsh ink rim */
+.doodle-card.print-card .card-edge:nth-child(3) {
+  box-shadow:
+    0 34px 62px -24px rgba(18, 20, 24, 0.22),
+    0 10px 22px -12px rgba(18, 20, 24, 0.09);
+}
+
+/* Quiet Micro Header inside Card */
+.print-card .print-top {
+  position: absolute;
+  top: 4.8%;
+  left: 6.5%;
+  right: 6.5%;
+  z-index: 4;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2cqw;
+  color: var(--home-muted);
+}
+
+.print-series {
+  display: inline-flex;
+  align-items: center;
+  gap: 1.8cqw;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--home-muted);
+  font: 500 2.9cqw/1 var(--home-mono);
+  letter-spacing: 0.12em;
+}
+
+.print-dot {
+  display: inline-block;
+  width: 2cqw;
+  height: 2cqw;
+  border-radius: 50%;
+  background: var(--enamel);
+  opacity: 0.72;
+}
+
+.print-serial {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: rgba(22, 22, 20, 0.44);
+  font: 500 2.9cqw/1 var(--home-mono);
+  letter-spacing: 0.08em;
+}
+
+/* Studio-Lit Recessed Exhibition Stage (Zero Checkerboard, Zero Thick Border) */
+.print-card .print-pattern {
+  position: absolute;
+  top: 12.2%;
+  left: 5.5%;
+  right: 5.5%;
+  bottom: 33.5%;
+  overflow: hidden;
+  border-radius: 4cqw;
+  border: 1px solid rgba(22, 22, 20, 0.055);
+  background-color: #f4f4f1;
+  background-image:
+    radial-gradient(circle at 50% 42%, rgba(255, 255, 255, 0.92) 0%, rgba(255, 255, 255, 0.15) 54%, transparent 100%),
+    radial-gradient(ellipse 76% 68% at 50% 56%, color-mix(in srgb, var(--plate-paper) 34%, transparent) 0%, transparent 74%),
+    linear-gradient(180deg, #f8f8f5 0%, #efefe9 100%);
+  box-shadow: inset 0 1px 12px rgba(20, 22, 26, 0.04);
+}
+
+/* Soft ambient-occlusion floor shadow under the 3D sculpture */
+.print-card .print-pattern::before {
+  content: "";
+  position: absolute;
+  width: 52%;
+  height: 9%;
+  left: 24%;
+  bottom: 6%;
+  border-radius: 50%;
+  background: radial-gradient(ellipse, rgba(22, 22, 20, 0.18), transparent 72%);
+  filter: blur(2px);
+  z-index: 1;
+}
+
+/* Gossamer studio specular light sweep on tilt/idle */
+.print-card .print-pattern::after {
+  content: "";
+  position: absolute;
+  inset: -20% -42%;
+  background:
+    radial-gradient(ellipse 46% 36% at 50% 34%, rgba(255, 255, 255, 0.62), transparent 52%),
+    linear-gradient(
+      118deg,
+      transparent 34%,
+      rgba(255, 255, 255, 0.36) 46%,
+      color-mix(in srgb, var(--plate-paper) 22%, rgba(255, 255, 255, 0.45)) 50%,
+      transparent 60%
+    );
+  transform: translate(calc((var(--px, 50) - 50) * 0.58%), calc((var(--py, 50) - 50) * 0.22%));
+  opacity: 0.68;
+  pointer-events: none;
+}
+
+/* 3D Cat Sculpture floating cleanly in studio stage */
+.print-card .char-pop {
+  top: 13.8%;
+  left: 14%;
+  width: 72%;
+  aspect-ratio: 1;
+}
+
+.print-card .char-pop > .artwork-viewport {
+  filter: drop-shadow(0 12px 16px rgba(20, 22, 26, 0.14));
+}
+
+/* Open, Frameless Swiss Typography Plaque in Lower Third */
+.profile-plaque {
+  position: absolute;
+  left: 6.5%;
+  right: 6.5%;
+  bottom: 4.8%;
+  top: 69%;
+  z-index: 4;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1.4cqw 0 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  box-sizing: border-box;
+  text-align: left;
+}
+
+.profile-plaque .profile-name {
+  position: static;
+}
+
+.profile-plaque .profile-name strong {
+  display: block;
+  font: 680 7.2cqw/1.18 var(--font-display);
+  letter-spacing: -0.03em;
+  color: var(--home-ink);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.profile-plaque .profile-name span {
+  display: block;
+  margin-top: 1.1cqw;
+  font: 500 2.85cqw/1.1 var(--home-mono);
+  letter-spacing: 0.1em;
+  color: var(--home-muted);
+  text-transform: uppercase;
+}
+
+.profile-plaque .profile-foot {
+  position: static;
+  height: auto;
+  padding-top: 2.2cqw;
+  border-top: 1px solid var(--home-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2cqw;
+}
+
+.profile-trait {
+  font: 450 3.3cqw/1.2 var(--font-ui);
+  color: var(--home-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.profile-plaque .profile-foot b {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 7cqw;
+  height: 7cqw;
+  border-radius: 50%;
+  border: 1px solid rgba(22, 22, 20, 0.14);
+  background: transparent;
+  color: var(--home-ink);
+  font-size: 3.9cqw;
+  font-weight: 400;
+  transition: background-color 220ms ease, color 220ms ease, border-color 220ms ease, transform 240ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.print-card.hovered .profile-plaque .profile-foot b,
+.print-card.orbit-selected .profile-plaque .profile-foot b {
+  background: #161614;
+  border-color: #161614;
+  color: #ffffff;
+}
+
+.print-card.hovered .profile-plaque .profile-foot b {
+  transform: translate(1px, -1px);
+}
+
+/* Flagship Card 05 (Cantonese — Warm Champagne-Silk Porcelain + Brushed Satin Gold Accent) */
+.doodle-card.print-card[data-finish="champagne"] .card-face {
+  --enamel: #c29542;
+  color: #1c1915;
+  background:
+    radial-gradient(ellipse 88% 58% at 50% 0%, rgba(255, 254, 250, 0.98) 0%, rgba(255, 250, 238, 0.55) 58%, transparent 100%),
+    linear-gradient(158deg, #fffefb 0%, #faf5e9 54%, #f1e6cf 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 254, 248, 0.98),
+    inset 0 0 0 1px rgba(206, 172, 106, 0.28);
+}
+
+.doodle-card.print-card[data-finish="champagne"] .card-face::after {
+  border: 1px solid rgba(188, 151, 84, 0.44);
+  box-shadow: inset 0 1px 2px rgba(255, 252, 242, 0.9);
+}
+
+.doodle-card.print-card[data-finish="champagne"] .card-edge {
+  background: #e1d4b8;
+}
+
+.doodle-card.print-card[data-finish="champagne"] .card-edge:nth-child(3) {
+  box-shadow:
+    0 34px 64px -22px rgba(132, 100, 44, 0.24),
+    0 10px 24px -10px rgba(154, 118, 56, 0.12);
+}
+
+.doodle-card.print-card[data-finish="champagne"] .print-series {
+  color: #826530;
+}
+
+.doodle-card.print-card[data-finish="champagne"] .print-dot {
+  background: #c59843;
+  opacity: 1;
+  box-shadow: 0 0 0 2.5px rgba(197, 152, 67, 0.2);
+}
+
+.doodle-card.print-card[data-finish="champagne"] .print-serial {
+  color: rgba(130, 101, 48, 0.72);
+}
+
+.doodle-card.print-card[data-finish="champagne"] .print-pattern {
+  border-color: rgba(190, 154, 88, 0.24);
+  background-color: #f7f1e3;
+  background-image:
+    radial-gradient(circle at 50% 40%, rgba(255, 254, 250, 0.95) 0%, rgba(255, 252, 244, 0.24) 52%, transparent 100%),
+    radial-gradient(ellipse 78% 66% at 50% 58%, rgba(235, 206, 152, 0.36) 0%, rgba(239, 198, 186, 0.14) 55%, transparent 78%),
+    linear-gradient(180deg, #fcf9f1 0%, #f1e8d6 100%);
+  box-shadow:
+    inset 0 1px 14px rgba(150, 116, 56, 0.08),
+    inset 0 0 0 1px rgba(255, 252, 244, 0.75);
+}
+
+.doodle-card.print-card[data-finish="champagne"] .print-pattern::after {
+  background:
+    radial-gradient(ellipse 48% 36% at 50% 32%, rgba(255, 254, 248, 0.72), transparent 54%),
+    linear-gradient(
+      118deg,
+      transparent 32%,
+      rgba(255, 250, 236, 0.48) 44%,
+      rgba(232, 198, 134, 0.32) 50%,
+      rgba(255, 252, 244, 0.42) 55%,
+      transparent 64%
+    );
+  opacity: 0.82;
+}
+
+.doodle-card.print-card[data-finish="champagne"] .profile-plaque .profile-name strong {
+  color: #1c1915;
+}
+
+.doodle-card.print-card[data-finish="champagne"] .profile-plaque .profile-name span {
+  color: #8c703c;
+}
+
+.doodle-card.print-card[data-finish="champagne"] .profile-trait {
+  color: #6b5d44;
+}
+
+.doodle-card.print-card[data-finish="champagne"] .profile-plaque .profile-foot {
+  border-top-color: rgba(186, 149, 82, 0.22);
+}
+
+.doodle-card.print-card[data-finish="champagne"] .profile-plaque .profile-foot b {
+  border-color: rgba(186, 149, 82, 0.46);
+  color: #7c5e27;
+  background: rgba(255, 252, 244, 0.7);
+}
+
+.doodle-card.print-card[data-finish="champagne"]:is(.orbit-selected, .hovered) .profile-plaque .profile-foot b {
+  background: linear-gradient(135deg, #d6ad5e 0%, #b78834 100%);
+  border-color: #b78834;
+  color: #ffffff;
+  box-shadow: 0 4px 12px -3px rgba(183, 136, 52, 0.48);
+}
+
+/* Tone down sparkles on champagne card to ultra-subtle studio glint */
+.champagne-glints i {
+  opacity: 0.62;
+}
+
+/* Minimal Matte Graphite Card Back */
+.doodle-card.print-card .card-back {
+  color: #f3f2ee;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background:
+    radial-gradient(circle at 85% 15%, color-mix(in srgb, var(--plate-paper) 18%, transparent), transparent 52%),
+    linear-gradient(155deg, #232427 0%, #17181b 70%, #121316 100%);
+}
+
+.print-card .profile-back-id img {
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.print-card .card-back .profile-foot b {
+  background: #ffffff;
+  color: #161614;
+}
+
+/* =========================================================================
+   Responsive Breakpoints & Mobile 60fps Tuning
+   ========================================================================= */
+@media (pointer: coarse), (max-width: 780px) {
+  /* Remove full-screen SVG turbulence noise & heavy blur passes on mobile GPUs */
+  .stage-grain {
+    display: none !important;
+  }
+  .collection-nav .rubber-segment,
+  .orbit-controls,
+  .repack-button {
+    background: rgba(255, 255, 255, 0.92) !important;
+    backdrop-filter: blur(8px) !important;
+    -webkit-backdrop-filter: blur(8px) !important;
+  }
+  .doodle-card.print-card .card-edge:nth-child(3) {
+    box-shadow: 0 18px 34px -16px rgba(18, 20, 24, 0.2);
+  }
+}
+
+@media (max-width: 780px) {
+  .personal-header {
+    height: 58px;
+    padding: 0 16px;
+    grid-template-columns: auto 1fr auto;
+  }
+  .header-serial,
+  .header-sfx-label {
+    display: none;
+  }
+  .collection-nav {
+    position: fixed;
+    top: max(58px, calc(48px + env(safe-area-inset-top)));
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 28;
+  }
+  .collection-nav .rubber-segment {
+    --header-slot-pad: 14px;
+    --rs-font: 12.5px;
+  }
+  .collection-heading {
+    top: max(112px, calc(102px + env(safe-area-inset-top)));
+  }
+  .collection-heading h1 {
+    font-size: clamp(24px, 6.8vw, 32px);
+  }
+  .collection-heading .neon-subtitle {
+    font-size: 15px;
+    margin-top: 3px;
+  }
+  .pack-intro {
+    top: max(76px, calc(66px + env(safe-area-inset-top)));
+  }
+  .personal-bottom {
+    bottom: max(18px, calc(12px + env(safe-area-inset-bottom))) !important;
+    gap: 10px;
+  }
+  .repack-button {
+    position: static;
+    min-height: 36px;
+    padding: 0 14px;
+    width: auto;
+    height: auto;
+  }
+  .orbit-arrow {
+    width: 38px;
+    height: 38px;
+  }
+}
+
+@media (max-height: 600px) and (orientation: landscape) {
+  .personal-header {
+    height: 52px;
+  }
+  .collection-nav {
+    position: static;
+    transform: none;
+  }
+  .collection-heading {
+    top: 58px;
+  }
+  .pack-intro {
+    top: 58px;
+  }
+  .intro-edition-pill {
+    display: none;
+  }
+}

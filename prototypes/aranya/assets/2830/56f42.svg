@@ -1,0 +1,11 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="23" height="21.6888" viewBox="0 0 23 21.6888" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 784512">
+<mask id="stroke0_0_46" fill="white">
+<path d="M4.33458 5.97888C4.15819 4.772 5.09385 3.68965 6.31356 3.68965H20.6864C21.9061 3.68965 22.8418 4.772 22.6654 5.97888L21.4751 14.1235C21.2597 15.5971 19.9959 16.6896 18.5066 16.6896H8.49341C7.00413 16.6896 5.74032 15.5971 5.52495 14.1235L4.33458 5.97888Z"/>
+</mask>
+<path id="Rectangle 25831" d="M8.49341 16.6896H18.5066C19.9959 16.6896 21.2597 15.5971 21.4751 14.1235L22.6654 5.97888C22.8418 4.772 21.9061 3.68965 20.6864 3.68965H6.31356C5.09385 3.68965 4.15819 4.772 4.33458 5.97888L5.52495 14.1235C5.74032 15.5971 7.00413 16.6896 8.49341 16.6896Z" stroke-width="4" stroke="black" mask="url(#stroke0_0_46)"/>
+<path id="Vector 211" d="M1 1L3.6486 1C4.13932 1 4.55753 1.35607 4.6358 1.8405L5.5 7.18945" stroke-width="2" stroke-linecap="round" stroke="black"/>
+<circle id="Ellipse 4413" cx="8" cy="19.6888" r="2" fill="black"/>
+<circle id="Ellipse 4414" cx="19" cy="19.6888" r="2" fill="black"/>
+</g>
+</svg>

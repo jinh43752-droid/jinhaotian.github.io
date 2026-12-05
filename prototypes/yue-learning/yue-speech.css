@@ -1,0 +1,26 @@
+.phone > .yue-voice-player {
+  position: absolute; bottom: 94px; left: 12px; right: 12px; z-index: 28;
+  display: flex; align-items: center; gap: 10px; padding: 10px 12px;
+  border: 1px solid #ffd0dc; border-radius: 14px; background: #fff7fa;
+  color: #6d2440; box-shadow: 0 4px 18px #6b294523;
+  font: 12px/1.5 'PingFang SC', 'Microsoft YaHei', sans-serif;
+}
+.phone > .yue-voice-player[hidden] { display: none; }
+.yue-voice-player > span { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.yue-voice-player > button { flex-shrink: 0; min-width: 44px; min-height: 36px; padding: 6px 10px; border-radius: 9px; background: #ff5b80; color: #fff; font-weight: 600; }
+.yue-voice-player[data-state='error'] > span { white-space: normal; }
+.yue-voice-player > button:focus-visible { outline: 2px solid #9c2550; outline-offset: 2px; }
+
+/* The pronunciation dock provides its own stop control during a demonstration. */
+.phone:has(.pronunciation-play:disabled) > .yue-voice-player:is([data-state='loading'], [data-state='playing']) {
+  display: none;
+}
+.phone:has(.pronunciation-dock) > .yue-voice-player[data-state='error'] {
+  bottom: 118px;
+}
+/* Float voice player at top below status bar whenever a modal/sheet is open so it never overlaps modal controls. */
+.phone:has(.dictionary-practice-backdrop, .backdrop, .member-backdrop, .photo-panel-backdrop, .interpret-backdrop, .pronunciation-backdrop) > .yue-voice-player {
+  top: 52px;
+  bottom: auto;
+  z-index: 55;
+}

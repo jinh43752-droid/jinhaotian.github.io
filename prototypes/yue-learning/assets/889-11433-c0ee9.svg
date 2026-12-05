@@ -1,0 +1,24 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="15" height="2.3737" viewBox="0 0 15 2.3737" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Mask group">
+<mask id="mask0_0_27" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="1" y="0" width="14" height="3">
+<path id="Rectangle 455653518" d="M2.15648 2.04754C1.37889 1.30923 1.90143 0 2.97369 0L13.8131 0C14.4686 0 15 0.531372 15 1.18685C15 1.84233 14.4686 2.3737 13.8131 2.3737L2.97369 2.3737C2.66956 2.3737 2.37704 2.25695 2.15648 2.04754Z" fill="#9FB7FF"/>
+</mask>
+<g mask="url(#mask0_0_27)">
+<g id="Ellipse 72662" filter="url(#filter0_d_0_27)">
+<path d="M36.2577 1.12168C36.2577 4.12932 30.6448 6.77118 23.8597 7.44182C23.5536 7.47207 23.2516 7.35454 23.0424 7.12906L21.9597 5.96201C21.564 5.53554 20.8892 5.53554 20.4935 5.96201L19.4034 7.13692C19.1984 7.35792 18.9039 7.47544 18.6034 7.45127C11.508 6.88058 5.582 4.22109 5.582 1.12168C5.582 -2.39339 12.449 -5.24292 20.9198 -5.24292C29.3907 -5.24292 36.2577 -2.39339 36.2577 1.12168Z" fill="#D9D9D9"/>
+</g>
+</g>
+</g>
+<defs>
+<filter id="filter0_d_0_27" x="3.582" y="-6.24292" width="32.6757" height="14.6973" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="-1"/>
+<feGaussianBlur stdDeviation="0.5"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.700161 0 0 0 0 0.0679524 0 0 0 0 0.78366 0 0 0 0.14 0"/>
+<feBlend mode="multiply" in2="BackgroundImageFix" result="effect1_dropShadow_0_27"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_27" result="shape"/>
+</filter>
+</defs>
+</svg>

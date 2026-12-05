@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-CN" data-studio-light="day">
+<head>
+ <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+ <meta name="description" content="拆开一包好奇心，发现八个关于我的切面。">
+ <meta name="theme-color" content="#eeece7"><title>holo — 拆开，认识我。</title>
+ <link rel="icon" type="image/svg+xml" href="assets/personal/favicon.svg">
+ <link rel="preload" as="fetch" href="content.json" crossorigin>
+ <link rel="stylesheet" href="src/styles.css"><link rel="stylesheet" href="src/personal.css"><link rel="stylesheet" href="src/doodle-cards.css"><link rel="stylesheet" href="src/portfolio-details.css"><link rel="stylesheet" href="src/detail-pages/detail-pages.css"><link rel="stylesheet" href="src/detail-pages/scroll-effects.css">
+ <link rel="stylesheet" href="src/pack-art.css"><link rel="stylesheet" href="assets/ui/header.css"><link rel="stylesheet" href="src/collector-home.css">
+</head><body>
+<header class="personal-header">
+ <div class="header-brand-group">
+  <a class="personal-logo" href="./" aria-label="JHT 个人档案首页">JHT<img class="logo-mascot" src="assets/personal/raglow-mark.svg" width="32" height="28" alt="" draggable="false"></a>
+  <span class="header-serial" id="headerSerial" lang="en">VOL.01</span>
+ </div>
+ <nav class="collection-nav" id="collectionNav" aria-label="卡片分类" hidden>
+  <button type="button" data-start="about">个人档案</button>
+  <button type="button" data-start="project-01">精选项目</button>
+  <button type="button" data-start="contact">联系我</button>
+ </nav>
+ <div class="header-utility">
+  <span class="header-sfx-label" lang="en">SFX</span>
+  <span id="soundControl"></span>
+ </div>
+</header>
+<div class="pack-intro" id="packIntro">
+ <span class="intro-edition-pill" lang="en">JHT PORTFOLIO · 08 INTERACTIVE OBJECTS</span>
+ <h1>拆开，认识我<span>。</span></h1>
+ <p class="neon-subtitle" lang="en">Unpack my story</p>
+</div>
+<section class="collection-heading" id="collectionHeading" aria-labelledby="collectionTitle" hidden>
+ <h1 id="collectionTitle"></h1>
+ <p class="neon-subtitle" id="collectionSubtitle" lang="en"></p>
+</section>
+  <main class="stage" id="stage">
+    <div class="personal-backdrop" aria-hidden="true"></div>
+    <i class="stage-spotlight" aria-hidden="true"></i>
+    <i class="stage-grain" aria-hidden="true"></i>
+    <i class="ground-shadow" id="groundShadow" aria-hidden="true"></i>
+
+    <div class="scene" id="scene">
+      <!-- 袋口内侧彩虹光流层 -->
+      <div class="jet-anchor" id="jetAnchor" aria-hidden="true">
+        <svg class="light-jet" id="lightJet" viewBox="0 0 100 76"></svg>
+      </div>
+
+      <div class="orbit-card-layer" id="orbitCardLayer"></div>
+
+      <!-- 立体镀铝复合膜补充包 -->
+      <div class="pack" id="pack">
+        <div class="pouch-face front" aria-hidden="true">
+          <i class="pouch-print"></i>
+          <i class="tear-guide"></i>
+          <span class="lip-shadow"><i class="foil-lip" id="bodyLip"></i></span>
+
+          <div class="pouch-foil-frame">
+            <div class="pouch-header">
+              <b class="brand-mark" id="brandLogo">PRISM</b>
+            </div>
+            <i class="pouch-halo-ring"></i>
+          </div>
+
+          <div class="mascot-slot">
+            <img id="packCat" class="pack-cat" width="720" height="720" alt="" draggable="false" decoding="async" fetchpriority="high">
+          </div>
+
+        </div>
+
+        <div class="pouch-face back" aria-hidden="true">
+          <i class="pouch-print"></i>
+          <i class="back-fin"></i>
+          <div class="back-print-box">
+            <b class="brand-mark back-mark" id="backLogo">PRISM</b>
+          </div>
+          <i class="back-barcode"></i>
+        </div>
+
+        <!-- 12 段可弯曲撕条容器 -->
+        <div class="tear-flap" id="tearFlap" aria-hidden="true"></div>
+
+        <!-- 扩大热区的交互抓取按钮 -->
+        <button
+          class="grab-zone"
+          id="grabZone"
+          type="button"
+          aria-label="个人卡包（含八张闪卡）。按住顶部封口横向拖动撕开包装，或直接点击拆包。"
+        ></button>
+      </div>
+    </div>
+
+    <!-- 纸屑、撕口火花与翻牌冲击波画布 -->
+    <canvas class="confetti-canvas" id="confettiCanvas" aria-hidden="true"></canvas>
+  </main>
+<div class="personal-bottom"><button id="openPackBtn" class="open-button" type="button">拆包 <span>↗</span></button>
+ <nav id="orbitControls" class="orbit-controls" aria-label="浏览个人闪卡" hidden>
+  <button id="orbitPrev" class="orbit-arrow" type="button" aria-label="上一张闪卡">←</button>
+  <div id="orbitDots" class="orbit-dots" role="group" aria-label="选择闪卡"></div>
+  <button id="orbitNext" class="orbit-arrow" type="button" aria-label="下一张闪卡">→</button>
+ </nav>
+ <button id="againBtn" class="repack-button" type="button" aria-label="再拆一次" title="再拆一次" hidden><span aria-hidden="true">↻</span><span>再拆一次</span></button>
+</div>
+<p class="sr-only" id="liveStatus" role="status" aria-live="polite"></p>
+<noscript><p class="no-js">请启用 JavaScript 体验互动卡包。个人资料保存在 content.json。</p></noscript>
+<script type="module" src="src/portfolio-details.js"></script><script type="module" src="src/main.js"></script>
+</body></html>

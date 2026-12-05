@@ -1,0 +1,19 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="17.0006" height="19" viewBox="0 0 17.0006 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 2147225001">
+<g id="Rectangle 455653774">
+<rect width="17" height="19" rx="2" fill="url(#paint0_radial_0_134)"/>
+<rect x="0.25" y="0.25" width="16.5" height="18.5" rx="1.75" stroke="url(#paint1_linear_0_134)" stroke-opacity="0.6" style="mix-blend-mode:overlay" stroke-width="0.5"/>
+</g>
+<path id="Union" d="M17.0005 4H14.0005V8.19141C14.0002 8.56265 13.6091 8.80428 13.2769 8.63867L12.2231 8.11133C12.0827 8.04132 11.9173 8.04132 11.7769 8.11133L10.7231 8.63867C10.3909 8.80428 10.0008 8.56265 10.0005 8.19141V4H4.99951C4.44745 3.99974 4.00049 3.55212 4.00049 3C4.00049 2.44788 4.44745 2.00026 4.99951 2H17.0005V4Z" fill="#F0F0FE"/>
+</g>
+<defs>
+<radialGradient id="paint0_radial_0_134" cx="0" cy="0" r="1" gradientTransform="matrix(-9 -13.8529 14.6472 -8.12507 17 22.3529)" gradientUnits="userSpaceOnUse">
+<stop offset="0.13825" stop-color="#002095"/>
+<stop offset="1" stop-color="#1064EC"/>
+</radialGradient>
+<linearGradient id="paint1_linear_0_134" x1="8.5" y1="0" x2="8.5" y2="19" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</linearGradient>
+</defs>
+</svg>

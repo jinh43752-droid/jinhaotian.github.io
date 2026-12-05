@@ -1,0 +1,11 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="16" height="18" viewBox="0 0 16 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 2147224711">
+<mask id="stroke0_0_150" maskUnits="userSpaceOnUse" x="0" y="0" width="16" height="18" fill="black">
+<rect fill="white" width="16" height="18"/>
+<path d="M2 2.7C2 2.3134 2.33579 2 2.75 2H9.85584C10.1091 2 10.353 2.09612 10.5382 2.26894L13.6823 5.2035C13.885 5.39262 14 5.65737 14 5.93455V15.3C14 15.6866 13.6642 16 13.25 16H2.75C2.33579 16 2 15.6866 2 15.3V2.7Z"/>
+</mask>
+<path id="Vector" d="M2 2.7C2 2.3134 2.33579 2 2.75 2H9.85584C10.1091 2 10.353 2.09612 10.5382 2.26894L13.6823 5.2035C13.885 5.39262 14 5.65737 14 5.93455V15.3C14 15.6866 13.6642 16 13.25 16H2.75C2.33579 16 2 15.6866 2 15.3V2.7Z" stroke-width="4" stroke-linejoin="round" stroke="black" mask="url(#stroke0_0_150)"/>
+<path id="Vector_2" d="M4.57141 5.5H7.14284" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+<path id="Vector_3" d="M4.57141 9H8.85713" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+</g>
+</svg>

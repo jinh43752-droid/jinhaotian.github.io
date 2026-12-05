@@ -1,0 +1,76 @@
+.pack {
+  --pack-print-ink: color-mix(in srgb, var(--pack-highlight) 25%, #fff6e5);
+  --pack-print-tile: calc(var(--pack-w) * 0.09);
+}
+
+.pouch-print {
+  position: absolute;
+  inset: 20.2% 4% var(--crimp-h);
+  background-position: center;
+  background-size: var(--pack-print-tile) var(--pack-print-tile);
+  mask-image: linear-gradient(transparent, #000 18% 76%, transparent);
+  opacity: 0.32;
+  pointer-events: none;
+}
+
+.pack[data-pattern="dots"] .pouch-print {
+  background-image: radial-gradient(circle, var(--pack-print-ink) 15%, transparent 19%);
+  background-size: calc(var(--pack-print-tile) * 0.7) calc(var(--pack-print-tile) * 0.7);
+}
+
+.pack[data-pattern="checks"] .pouch-print {
+  background-image: conic-gradient(
+    var(--pack-print-ink) 25%,
+    transparent 25% 50%,
+    var(--pack-print-ink) 50% 75%,
+    transparent 75%
+  );
+  opacity: 0.18;
+}
+
+.pack[data-pattern="rays"] .pouch-print {
+  background-image: repeating-conic-gradient(
+    from 6deg at 50% 58%,
+    transparent 0deg 15deg,
+    var(--pack-print-ink) 15deg 19deg,
+    transparent 19deg 24deg
+  );
+  background-size: 100% 100%;
+}
+
+.pack[data-pattern="diamonds"] .pouch-print {
+  background:
+    repeating-linear-gradient(45deg, transparent 0 calc(var(--pack-print-tile) - 1px), var(--pack-print-ink) calc(var(--pack-print-tile) - 1px) var(--pack-print-tile)),
+    repeating-linear-gradient(-45deg, transparent 0 calc(var(--pack-print-tile) - 1px), var(--pack-print-ink) calc(var(--pack-print-tile) - 1px) var(--pack-print-tile));
+}
+
+.pack .mascot-slot {
+  top: 34.5%;
+  left: 17%;
+  width: 66%;
+}
+
+.pack-cat {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  pointer-events: none;
+}
+
+.pack .pack-foot,
+.pack .pack-micro-spec {
+  text-shadow: 0 1px 2px #281b3373;
+}
+
+.pack.dark-ink {
+  --pack-print-ink: #9b9386;
+}
+
+.pack.dark-ink :is(.brand-mark, .tear-label, .edition-tag, .pack-foot, .pack-micro-spec, .back-blurb, .back-spec) {
+  color: #342f29;
+}
+
+.pack.dark-ink .edition-tag {
+  background-color: #fffdf9a6;
+}

@@ -1,0 +1,54 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="Group 2147225000">
+<g id="Vector">
+<use xlink:href="#stroke0_0_163" fill="#AEAEAE"/>
+<use xlink:href="#stroke0_0_163" fill="url(#paint0_radial_0_163)"/>
+<use xlink:href="#stroke0_0_163" fill="url(#paint1_radial_0_163)"/>
+<mask id="stroke1_0_163" fill="white">
+<use xlink:href="#stroke0_0_163"/>
+</mask>
+<path d="M0.21111 15.2494C-0.1987 16.0496 -0.33544 18.4232 2.94304 18.8233C4.2967 18.9885 6.87298 19.0187 9.5 18.9909C12.127 19.0187 14.7033 18.9885 16.057 18.8233C19.3354 18.4232 19.1987 16.0496 18.7889 15.2494C18.5037 14.6925 15.5068 11.7975 12.7436 10.2226C14.2496 9.21306 15.2373 7.51993 15.2373 5.60156C15.2373 2.5079 12.6686 0 9.5 0C6.33135 0 3.76266 2.5079 3.76266 5.60156C3.76266 7.51993 4.75038 9.21306 6.25638 10.2226C3.49317 11.7975 0.49627 14.6925 0.21111 15.2494Z" stroke-linejoin="round" stroke="url(#paint2_linear_0_163)" stroke-opacity="0.6" mask="url(#stroke1_0_163)"/>
+</g>
+<g id="Vector 27785">
+<use xlink:href="#stroke2_0_163" fill="#D9D9D9"/>
+<use xlink:href="#stroke2_0_163" fill="url(#paint3_linear_0_163)"/>
+<use xlink:href="#stroke2_0_163" fill="url(#paint4_radial_0_163)"/>
+<use xlink:href="#stroke2_0_163" fill="url(#paint5_radial_0_163)"/>
+<mask id="stroke3_0_163" maskUnits="userSpaceOnUse" x="10" y="10" width="10" height="10" fill="black">
+<rect fill="white" x="10" y="10" width="10" height="10"/>
+<use xlink:href="#stroke2_0_163"/>
+</mask>
+<path d="M15 19C14.1111 19 11 17.1333 11 14.8045C11 13.4799 11.4211 12.6043 12.4737 12.1542C13.8302 11.5743 15 12.8168 15 12.8168C15 12.8168 16.1698 11.5743 17.5263 12.1542C18.5789 12.6043 19 13.4799 19 14.8045C19 17.1333 15.8889 19 15 19Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#F0F0FE" mask="url(#stroke3_0_163)"/>
+</g>
+</g>
+<defs>
+<radialGradient id="paint0_radial_0_163" cx="0" cy="0" r="1" gradientTransform="matrix(-6.14706 -10.1333 14.5496 -11.3365 10.6176 19.6333)" gradientUnits="userSpaceOnUse">
+<stop stop-color="#717171"/>
+<stop offset="0.291664" stop-color="#909090"/>
+<stop offset="1" stop-color="#BCBCBC"/>
+</radialGradient>
+<radialGradient id="paint1_radial_0_163" cx="0" cy="0" r="1" gradientTransform="matrix(-10.0588 -13.8529 16.3704 -8.12507 19 22.3529)" gradientUnits="userSpaceOnUse">
+<stop offset="0.13825" stop-color="#002095"/>
+<stop offset="1" stop-color="#1064EC"/>
+</radialGradient>
+<linearGradient id="paint2_linear_0_163" x1="9.5" y1="0" x2="9.5" y2="19" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="paint3_linear_0_163" x1="16.1429" y1="19.5833" x2="11.4399" y2="12.6729" gradientUnits="userSpaceOnUse">
+<stop stop-color="#8F8F8F"/>
+<stop offset="0.53255" stop-color="#AAAAAA"/>
+</linearGradient>
+<radialGradient id="paint4_radial_0_163" cx="0" cy="0" r="1" gradientTransform="matrix(-3.42857 -4.52941 6.09386 -2.39518 19 20.2353)" gradientUnits="userSpaceOnUse">
+<stop stop-color="#717171"/>
+<stop offset="0.27345" stop-color="#909090"/>
+<stop offset="1" stop-color="#BCBCBC"/>
+</radialGradient>
+<radialGradient id="paint5_radial_0_163" cx="0" cy="0" r="1" gradientTransform="matrix(-4.23529 -5.10372 6.89279 -2.99345 19 20.2353)" gradientUnits="userSpaceOnUse">
+<stop offset="0.13825" stop-color="#002095"/>
+<stop offset="1" stop-color="#1064EC"/>
+</radialGradient>
+<path id="stroke0_0_163" d="M0.21111 15.2494C-0.1987 16.0496 -0.33544 18.4232 2.94304 18.8233C4.2967 18.9885 6.87298 19.0187 9.5 18.9909C12.127 19.0187 14.7033 18.9885 16.057 18.8233C19.3354 18.4232 19.1987 16.0496 18.7889 15.2494C18.5037 14.6925 15.5068 11.7975 12.7436 10.2226C14.2496 9.21306 15.2373 7.51993 15.2373 5.60156C15.2373 2.5079 12.6686 0 9.5 0C6.33135 0 3.76266 2.5079 3.76266 5.60156C3.76266 7.51993 4.75038 9.21306 6.25638 10.2226C3.49317 11.7975 0.49627 14.6925 0.21111 15.2494Z"/>
+<path id="stroke2_0_163" d="M11 14.8045C11 17.1333 14.1111 19 15 19C15.8889 19 19 17.1333 19 14.8045C19 13.4799 18.5789 12.6043 17.5263 12.1542C16.1698 11.5743 15 12.8168 15 12.8168C15 12.8168 13.8302 11.5743 12.4737 12.1542C11.4211 12.6043 11 13.4799 11 14.8045Z"/>
+</defs>
+</svg>

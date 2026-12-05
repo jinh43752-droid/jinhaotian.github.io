@@ -1,0 +1,383 @@
+:root {
+  --card-ink: #383432;
+  --card-line-width: 3.5px;
+  --card-outline: var(--card-line-width) solid var(--card-ink);
+}
+
+.doodle-card {
+  --doodle-ink: #252019;
+  --doodle-window-inset: 5.2%;
+  --doodle-window-top: 26%;
+  --doodle-window-width: 89.6%;
+  --doodle-panel-ratio: 1;
+}
+
+.doodle-card .card-face {
+  background: linear-gradient(150deg, #fffef9 8%, #f8efe0 100%);
+  color: var(--doodle-ink);
+  box-shadow: inset 0 0 0 1px #4a332847;
+}
+
+/* Ink sits over the printed face without shifting the shared artwork crop. */
+.doodle-card .card-face::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: var(--card-outline);
+  border-radius: inherit;
+  z-index: 8;
+  pointer-events: none;
+}
+
+.doodle-card .card-back { border: var(--card-outline); }
+.doodle-card .card-edge { background: var(--card-ink); }
+
+.doodle-card .card-inner-bevel {
+  inset: 1.35%;
+  border-radius: 4.3cqw;
+  box-shadow: none;
+  border-color: #fffefa;
+}
+
+.doodle-card.sheet-cover {
+  --card-w: calc(var(--card-h) * var(--cover-ratio));
+  --doodle-art-depth: 0.6px;
+}
+
+.sheet-cover .card-face {
+  background: #fff;
+}
+
+.sheet-cover-view {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* Draw the full print without any seams until the scene flies into the detail. */
+.sheet-cover:not(.layered-cover, .pd-transition-art) > .char-pop {
+  opacity: 0;
+}
+
+.pd-frame-skin.pd-art-detached:not(.layered-cover) .sheet-cover-view {
+  clip-path: var(--cover-art-hole);
+}
+
+.doodle-header {
+  position: absolute;
+  display: grid;
+  row-gap: 0.95cqw;
+  top: 4.9%;
+  left: 6%;
+  right: 6%;
+  z-index: 3;
+  text-align: left;
+}
+
+.doodle-edition {
+  display: flex;
+  align-items: center;
+  gap: 2.25cqw;
+  font-size: 4.1cqw;
+  font-weight: 850;
+  letter-spacing: 0.045em;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.doodle-rule {
+  min-width: 3cqw;
+  flex: 1;
+  height: 0.76cqw;
+  border-radius: 100vmax;
+  background: currentColor;
+}
+
+.doodle-number {
+  font-size: 4.65cqw;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.025em;
+}
+
+.doodle-title {
+  display: block;
+  font-family: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  font-size: 11.1cqw;
+  font-weight: 850;
+  letter-spacing: -0.035em;
+  line-height: 1.14;
+  white-space: nowrap;
+}
+
+.doodle-kicker {
+  margin: 0;
+  color: #4d3930;
+  font-size: 4.75cqw;
+  font-weight: 650;
+  letter-spacing: 0.04em;
+  line-height: 1.18;
+}
+
+.doodle-ink-frame,
+.doodle-card .char-pop {
+  position: absolute;
+  top: var(--doodle-window-top);
+  left: var(--doodle-window-inset);
+  width: var(--doodle-window-width);
+  aspect-ratio: var(--doodle-panel-ratio);
+}
+
+.doodle-ink-frame {
+  z-index: 1;
+  border: max(1.5px, 1.12cqw) solid var(--doodle-ink);
+  border-radius: 5.2cqw 4.3cqw 4.7cqw 4cqw;
+  background: linear-gradient(155deg, #fff2d9, color-mix(in srgb, var(--card-edge-color) 22%, #fbecd6));
+}
+
+.doodle-card .char-pop > .artwork-viewport {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.doodle-card:not(.doodle-scene, .print-card) .char-pop > .artwork-viewport {
+  width: 78%;
+  height: 78%;
+  margin: 11%;
+}
+
+/* These crops already include their original ink border. Keep the extra rim slight. */
+.doodle-scene .doodle-ink-frame {
+  border-width: 1px;
+  background: #fffefa;
+}
+
+.doodle-card .char-pop,
+.doodle-card.settled.front-visible .char-pop {
+  transform: translateZ(var(--doodle-art-depth, 1.5px));
+}
+
+.doodle-card > .foil-holo {
+  transform: translateZ(2.5px);
+  backface-visibility: hidden;
+  border-radius: calc(var(--card-w) * 0.052);
+  mix-blend-mode: normal;
+  filter: none;
+  mask-image: radial-gradient(
+    ellipse 72% 66% at calc(var(--px) * 1%) calc(var(--py) * 1%),
+    #000, #0009 43%, transparent
+  );
+  opacity: 0.08;
+  transition: opacity 160ms ease-out;
+}
+
+.doodle-card.hovered > .foil-holo {
+  opacity: calc(0.23 + var(--hyp) * 0.24);
+}
+
+body[data-phase="opening"] .orbit-card-layer .doodle-card > .foil-holo {
+  transform: translateZ(1px);
+}
+
+.doodle-card .foil-glare {
+  opacity: calc(0.12 + var(--hyp) * 0.2);
+}
+
+.subject-window {
+  position: absolute;
+  inset: 0;
+  transform: translateZ(1.6px);
+  perspective: 800px;
+  clip-path: inset(var(--card-line-width) round calc(var(--card-w) * .052 - var(--card-line-width)));
+  pointer-events: none;
+  backface-visibility: hidden;
+}
+
+.layered-cover .subject-window > .char-pop {
+  opacity: 1;
+  transform: translate3d(0, 0, 3px);
+  transition: transform 220ms ease-out;
+}
+
+.layered-cover .char-pop > .artwork-viewport {
+  filter: drop-shadow(0 2px 1.6px rgb(44 33 24 / 20%));
+}
+
+/* Both faces turn around one fixed hit area. */
+.profile-rotor {
+  position: absolute; inset: 0; transform-style: preserve-3d;
+  pointer-events: none; transform: rotateY(0deg);
+  transition: transform 560ms cubic-bezier(.4,.02,.2,1);
+}
+.summary-up > .profile-rotor { transform: rotateY(180deg); }
+.summary-up > .champagne-glints { visibility: hidden; }
+@media (prefers-reduced-motion: reduce) {
+  .profile-rotor { transition: none; }
+}
+.print-card .card-face {
+  --enamel: var(--plate-enamel, #424650);
+  --rim-color: color-mix(in srgb, var(--enamel) 28%, #e7e4de);
+  color: #202328;
+  background: linear-gradient(148deg, #fffefa, #f8f7f2 55%, color-mix(in srgb, var(--plate-paper) 14%, #efeeea));
+  box-shadow: inset 0 0 0 1.5px var(--rim-color);
+}
+.print-card .card-face::after { border: 1px solid var(--rim-color); }
+.print-top, .profile-name, .profile-foot { position: absolute; left: 6.8%; right: 6.8%; }
+.print-top, .profile-foot { display: flex; align-items: center; justify-content: space-between; }
+.print-top { top: 4.2%; color: #555a60; font: 700 3.5cqw/1.2 var(--font-ui); letter-spacing: .08em; }
+.profile-name { top: 68%; text-align: left; }
+.profile-name strong { display: block; font-size: 8.1cqw; line-height: 1.2; letter-spacing: -.045em; }
+.profile-name span { display: block; margin-top: 1.6cqw; font: 600 3.75cqw/1.15 var(--font-ui); color: #515761; letter-spacing: .05em; }
+.profile-foot { bottom: 4%; height: 10%; padding-top: 2.5cqw; border-top: 1px solid #22252a35; font: 650 4.1cqw/1 var(--font-ui); }
+.profile-foot b { display: grid; place-items: center; width: 8cqw; aspect-ratio: 1; border-radius: 50%; background: #23262a; color: #fff; font-size: 4.8cqw; }
+.print-card .card-back {
+  color: #edf1f6; border: 1px solid #596270;
+  background: radial-gradient(ellipse at 100% 0%, color-mix(in srgb, var(--plate-enamel) 38%, #394557), transparent 68%),
+    linear-gradient(145deg, #313a47, #1e2530 67%, #202935);
+  text-align: left;
+}
+.profile-back-id { position: absolute; inset: 7% 7% auto; display: flex; gap: 3cqw; align-items: center; }
+.profile-back-id img { width: 19cqw; height: 19cqw; border-radius: 50%; object-fit: contain; background: var(--plate-paper); }
+.profile-back-id strong { display: block; font-size: 6.6cqw; line-height: 1.25; }
+.profile-back-id span { display: block; color: #d4dbe2; font: 600 3cqw/1.3 var(--font-ui); letter-spacing: .045em; }
+.profile-back-id > b { align-self: flex-start; margin-left: auto; color: #c7cfd9; font: 600 3.5cqw/1.3 var(--font-ui); }
+.profile-abstract { position: absolute; inset: 27% 7% auto; margin: 0; font: 500 5.3cqw/1.55 var(--font-ui); }
+.profile-topics { position: absolute; inset: auto 7% 18%; list-style: none; margin: 0; padding: 0; }
+.profile-topics li { border-top: 1px solid #ffffff30; padding: 2cqw 0; font: 500 4.3cqw/1.3 var(--font-ui); color: #d6dde5; }
+.card-back .profile-foot { border-color: #ffffff36; }
+.card-back .profile-foot b { color: #20242b; background: #f1f1ef; }
+.print-pattern {
+  position: absolute; inset: 11% 6% 35%; overflow: hidden; border-radius: 3.5cqw;
+  border: max(1px, .57cqw) solid var(--rim-color);
+  background:
+    radial-gradient(ellipse at 53% 80%, color-mix(in srgb, var(--plate-field) 45%, transparent), transparent 57%),
+    linear-gradient(145deg, color-mix(in srgb, var(--plate-paper) 48%, #eee9db),
+      color-mix(in srgb, var(--plate-field) 64%, #455051) 70%, color-mix(in srgb, var(--plate-field) 49%, #252f35));
+  box-shadow: 0 .45cqw .35cqw #140f325e, inset 1.35cqw 1.7cqw 2.8cqw #17202771;
+}
+.print-pattern::after {
+  content: ""; position: absolute; inset: -22% -45%;
+  background:
+    radial-gradient(ellipse at 48% 36%, #e8fdff75, transparent 28%),
+    linear-gradient(116deg, transparent 22%, #9872dd38 31%, #5c9aee8c 38%, #94efe5a8 42%,
+      #f7fff3ad 44%, #fff9de54 46%, #e6a5e17a 51%, #7855bb80 58%, transparent 67%);
+  transform: translate(calc((var(--px, 50) - 50) * .54%), calc((var(--py, 50) - 50) * .18%));
+  pointer-events: none;
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  body[data-phase="browsing"]:not([data-detail-open]) .orbit-selected:not(.hovered) .print-pattern::after {
+    animation: foil-rock 7s ease-in-out infinite alternate;
+  }
+}
+@keyframes foil-rock {
+  from { translate: -8% 0; }
+  to { translate: 8% 0; }
+}
+.print-pattern::before {
+  content: ""; position: absolute; width: 64%; height: 10%; left: 18%; bottom: 5%; border-radius: 50%;
+  background: radial-gradient(ellipse, #2f292c61, transparent 70%);
+}
+.print-card .char-pop { top: 11.2%; left: 12%; width: 76%; aspect-ratio: 1; }
+.print-card .char-pop > .artwork-viewport { width: 100%; height: 100%; margin: 0; filter: none; }
+.champagne-glints { display: none; }
+@media (prefers-reduced-motion: no-preference) {
+  body[data-phase="browsing"] .orbit-card-layer .card:is(.orbit-selected, .hovered, :focus-visible) > .champagne-glints {
+    display: block;
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    transform: translateZ(5px);
+    backface-visibility: hidden;
+  }
+  .champagne-glints i {
+    position: absolute;
+    left: 88%;
+    top: -4%;
+    width: 12px;
+    aspect-ratio: 1;
+    background: radial-gradient(ellipse, #fffae6 15%, #d9b577 62%, #bd955c);
+    clip-path: polygon(50% 0, 61% 39%, 100% 50%, 61% 61%, 50% 100%, 39% 61%, 0 50%, 39% 39%);
+    animation: champagne-drift 4.8s ease-in-out -1.8s infinite;
+  }
+  .champagne-glints i:nth-child(2) { left: -4%; top: 23%; width: 8px; animation-delay: -3.4s; }
+  .champagne-glints i:nth-child(3) { left: 102%; top: 74%; width: 10px; animation-delay: -.6s; }
+}
+@keyframes champagne-drift {
+  0%, 100% { opacity: 0; transform: translateY(4px) scale(.55); }
+  40% { opacity: .88; transform: translateY(-1px) scale(1); }
+  78% { opacity: 0; transform: translateY(-7px) scale(.62); }
+}
+
+.print-card[data-finish="champagne"] .print-pattern {
+  background: linear-gradient(135deg, #293e50, #637c82 52%, #c4aa7a);
+  border-color: #ccb07c;
+}
+.print-card[data-finish="champagne"] .card-face {
+  --rim-color: #edce9c;
+}
+.figure-foil {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  mask-position: center;
+  mask-size: contain;
+  mask-repeat: no-repeat;
+  mask-mode: alpha;
+}
+.figure-foil::before {
+  content: ""; position: absolute; inset: -35%;
+  background: linear-gradient(111deg, transparent 41%, #ffdf9a22 46%, #fff3cb80 49%, #fff9e744 50%, transparent 55%);
+  transform: translate(calc((var(--px) - 50) * .8%), calc((var(--py) - 50) * .25%));
+}
+@media (hover: hover) and (pointer: fine) {
+  .figure-foil::after {
+    content: ""; position: absolute; inset: 0;
+    background: radial-gradient(ellipse at calc(var(--px) * 1%) calc(var(--py) * 1%), #fff4d7b3, transparent 62%);
+    mask: var(--holo-glitter) 0 0 / 112px 112px;
+  }
+}
+@keyframes minted-reflection {
+  0%, 20% { transform: translateX(-65%); }
+  63%, 100% { transform: translateX(65%); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  body[data-phase="browsing"] .orbit-card-layer .parallax-enabled.orbit-selected:not(.hovered) .figure-foil::before {
+    animation: minted-reflection 4.8s ease-in-out infinite;
+  }
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .layered-cover.parallax-enabled.settled.hovered .subject-window > .char-pop {
+    transform: translate3d(calc((var(--px) - 50) * .11px), calc((var(--py) - 50) * .09px - 1px), 18px);
+    transition-duration: 120ms;
+  }
+}
+
+/* One foil layer on touch screens keeps the reflection during swipes. */
+@media (pointer: coarse) {
+  .stage-grain {
+    mix-blend-mode: normal;
+  }
+
+  body[data-phase="browsing"] .orbit-card-layer .card > .foil-holo {
+    mask: none;
+  }
+
+  body[data-phase="browsing"] .orbit-card-layer .card:not([data-finish="champagne"]) > .foil-holo {
+    background: linear-gradient(115deg, transparent 37%, #ffebc6 46%, #e8f7ff 52%, transparent 64%);
+    opacity: .2;
+  }
+
+  body[data-phase="browsing"] .orbit-card-layer .card > .foil-holo::after,
+  body[data-phase="browsing"] .orbit-card-layer .card .foil-glare,
+  body[data-phase="browsing"] .orbit-card-layer .card .foil-clearcoat {
+    display: none;
+  }
+}
+
+body[data-detail-open] .orbit-card-layer .champagne-glints > i,
+body[data-detail-open][data-phase="browsing"] .orbit-card-layer .parallax-enabled.orbit-selected .figure-foil::before {
+  animation-play-state: paused;
+}

@@ -1,0 +1,27 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="296.5" height="6.64474" viewBox="0 0 296.5 6.64474" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="Group 2147224767">
+<path id="Vector 25468" d="M2.5 3H294.5" stroke-width="4" stroke-linecap="round" stroke="url(#paint0_linear_0_139)" stroke-opacity="0.06"/>
+<path id="Vector 25469" d="M2.5 3.57422H137.5" stroke-width="5" stroke-linecap="round" stroke="url(#paint1_linear_0_139)"/>
+<g id="Ellipse 72705">
+<use xlink:href="#stroke0_0_139" fill="#0167FF"/>
+<mask id="stroke1_0_139" fill="white">
+<use xlink:href="#stroke0_0_139"/>
+</mask>
+<path d="M110.542 3.32237C110.542 5.15726 109.029 6.64474 107.162 6.64474C105.295 6.64474 103.781 5.15726 103.781 3.32237C103.781 1.48747 105.295 0 107.162 0C109.029 0 110.542 1.48747 110.542 3.32237Z" stroke-width="4" stroke="white" mask="url(#stroke1_0_139)"/>
+</g>
+<ellipse id="Ellipse 72707" cx="30.2181" cy="3.32196" rx="2.7042" ry="2.65789" fill="#0167FF" fill-opacity="0.33"/>
+<ellipse id="Ellipse 72711" cx="188.34" cy="3.32196" rx="2.7042" ry="2.65789" fill="black" fill-opacity="0.06"/>
+<ellipse id="Ellipse 72714" cx="267.23" cy="3.32196" rx="2.7042" ry="2.65789" fill="black" fill-opacity="0.06"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_139" x1="2.5" y1="3.5" x2="294.5" y2="3.5" gradientUnits="userSpaceOnUse">
+<stop/>
+<stop offset="0.804878" stop-color="#666666" stop-opacity="0.38"/>
+</linearGradient>
+<linearGradient id="paint1_linear_0_139" x1="2.5" y1="4.07422" x2="137.5" y2="4.07422" gradientUnits="userSpaceOnUse">
+<stop stop-color="white" stop-opacity="0.91"/>
+<stop offset="0.778914" stop-color="#0066FF"/>
+</linearGradient>
+<path id="stroke0_0_139" d="M110.542 3.32237C110.542 5.15726 109.029 6.64474 107.162 6.64474C105.295 6.64474 103.781 5.15726 103.781 3.32237C103.781 1.48748 105.295 0 107.162 0C109.029 0 110.542 1.48748 110.542 3.32237Z"/>
+</defs>
+</svg>

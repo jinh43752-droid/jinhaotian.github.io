@@ -1,0 +1,14 @@
+@media (max-width: 700px) {
+  .studio, .preview-stage {
+    min-width: 0;
+    height: 100dvh;
+  }
+
+  .preview-stage { overflow: hidden; }
+
+  /* Override the exported mockup's inline 812px height. */
+  .device, .device-inner { height: var(--device-height, 100dvh) !important; }
+  .device { zoom: var(--device-scale, 1); }
+  .device-inner > .viewport { height: 100%; }
+  .device-inner:has(> .bottom-nav) > .viewport { height: calc(100% - 96px); }
+}

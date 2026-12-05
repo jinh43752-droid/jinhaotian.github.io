@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="56" height="59.36" viewBox="0 0 56 59.36" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 2147225120" opacity="0.45">
+<mask id="stroke0_0_171" fill="white">
+<path d="M0 4.48C0 2.00576 2.00576 0 4.48 0H51.52C53.9942 0 56 2.00576 56 4.48V54.88C56 57.3542 53.9942 59.36 51.52 59.36H4.48C2.00576 59.36 0 57.3542 0 54.88V4.48Z"/>
+</mask>
+<path id="Rectangle 455653777" d="M4.48 59.36H51.52C53.9942 59.36 56 57.3542 56 54.88V4.48C56 2.00576 53.9942 0 51.52 0H4.48C2.00576 0 0 2.00576 0 4.48V54.88C0 57.3542 2.00576 59.36 4.48 59.36Z" stroke-width="13.44" stroke="white" mask="url(#stroke0_0_171)"/>
+<mask id="stroke1_0_171" fill="white">
+<path d="M33.4473 32.0527C-nan -nan -nan -nan 33.0361 32.0527L23.376 25.1279C22.9861 24.8487 22.4612 24.8487 22.0713 25.1279L12.4111 32.0527C-nan -nan -nan -nan 12 32.0527V1.18555H33.4473V32.0527Z"/>
+</mask>
+<path id="Subtract" d="M33.4473 32.0527C-nan -nan -nan -nan 33.0361 32.0527L23.376 25.1279C22.9861 24.8487 22.4612 24.8487 22.0713 25.1279L12.4111 32.0527C-nan -nan -nan -nan 12 32.0527V1.18555H33.4473V32.0527Z" stroke-width="11.2" stroke="white" mask="url(#stroke1_0_171)"/>
+</g>
+</svg>

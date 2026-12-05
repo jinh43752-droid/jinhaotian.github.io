@@ -1,0 +1,22 @@
+/* Keep the existing 44px design inset and the 375 x 812 prototype viewport. */
+.phone > .app-status-shell {
+  height: 44px;
+  background: var(--live-status-background, #fafafa);
+  isolation: isolate;
+}
+.phone:has(.home) { --live-status-background: #f0f2f6; }
+.phone:has(.photo-flow), .phone:has(.member-level-3), .phone:has(.member-level-4) { --live-status-background: #211f26; }
+.phone:has(.member-level-2) { --live-status-background: #09729d; }
+.live-status {
+  width: 100%; height: 44px; padding: 0 20px;
+  display: flex; align-items: center; justify-content: space-between;
+  color: inherit; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-variant-numeric: tabular-nums; white-space: nowrap;
+  user-select: none;
+}
+.live-status-time { font-size: 15px; font-weight: 600; line-height: 20px; letter-spacing: .2px; }
+.live-status-info { display: flex; align-items: center; gap: 12px; }
+.live-status-network, .live-status-battery { display: flex; align-items: center; gap: 4px; font-size: 11px; line-height: 16px; }
+.live-status svg { display: block; flex-shrink: 0; }
+.live-status .is-offline, .live-status .is-low { color: #b32643; }
+.phone:has(.photo-flow) .live-status .is-offline, .phone:has(.member-level-3) .live-status .is-offline, .phone:has(.member-level-4) .live-status .is-offline { color: #ffb6c5; }

@@ -1,0 +1,16 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="33.1813" height="33.9482" viewBox="0 0 33.1813 33.9482" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 2147224690">
+<path id="Polygon 97" d="M7.83113 28.0011C5.89406 28.0011 5.08822 25.5227 6.65491 24.3835L13.9863 19.0526C15.0177 18.3027 16.4781 18.6965 16.9925 19.8634L19.3428 25.1941C19.9257 26.5161 18.9576 28.0009 17.5128 28.001L7.83113 28.0011Z" fill="url(#paint0_linear_0_159)"/>
+<path id="Ellipse 72676" d="M33.1811 14.0005C33.1811 21.7328 26.7562 28.0011 18.8306 28.0011C15.3719 28.0011 12.199 26.8073 9.72111 24.8191C6.52094 22.2514 4.48006 18.3585 4.48006 14.0005C4.48006 6.26825 10.905 0 18.8306 0C26.7562 0 33.1811 6.26825 33.1811 14.0005Z" fill="url(#paint1_linear_0_159)"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_159" x1="7.9799" y1="24.1509" x2="13.1941" y2="27.8458" gradientUnits="userSpaceOnUse">
+<stop stop-color="#B8A0FD"/>
+<stop offset="1" stop-color="#AE92FD"/>
+</linearGradient>
+<linearGradient id="paint1_linear_0_159" x1="10.7194" y1="4.77291" x2="27.6621" y2="26.0854" gradientUnits="userSpaceOnUse">
+<stop stop-color="#D4C6FF"/>
+<stop offset="1" stop-color="#A181FC"/>
+</linearGradient>
+</defs>
+</svg>

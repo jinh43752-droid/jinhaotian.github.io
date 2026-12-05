@@ -1,0 +1,9 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="14" height="13" viewBox="0 0 14 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 784793">
+<mask id="stroke0_0_33" maskUnits="userSpaceOnUse" x="0" y="0" width="14" height="13" fill="black">
+<rect fill="white" width="14" height="13"/>
+<path d="M4.75 2C3.23122 2 2 3.29126 2 4.88409C2 7.76819 5.25 10.3901 7 11C8.75 10.3901 12 7.76819 12 4.88409C12 3.29126 10.7688 2 9.25 2C8.31992 2 7.49767 2.48424 7 3.22543C6.50233 2.48424 5.68007 2 4.75 2Z"/>
+</mask>
+<path id="Vector" d="M4.75 2C3.23122 2 2 3.29126 2 4.88409C2 7.76819 5.25 10.3901 7 11C8.75 10.3901 12 7.76819 12 4.88409C12 3.29126 10.7688 2 9.25 2C8.31993 2 7.49768 2.48424 7 3.22543C6.50232 2.48424 5.68007 2 4.75 2Z" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke="black" mask="url(#stroke0_0_33)"/>
+</g>
+</svg>

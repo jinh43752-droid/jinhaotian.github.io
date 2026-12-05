@@ -1,0 +1,29 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="21.1165" height="18.8797" viewBox="0 0 21.1165 18.8797" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="Group 2147224998">
+<g id="Rectangle 455653756">
+<use xlink:href="#stroke0_0_119" fill="url(#paint0_radial_0_119)"/>
+<mask id="stroke1_0_119" fill="white">
+<use xlink:href="#stroke0_0_119"/>
+</mask>
+<path d="M16.999 1.91586H12.378C12.0474 1.91586 11.7219 1.83389 11.4307 1.67728L8.75566 0.238583C8.46446 0.0819728 8.13898 0 7.80834 0H2C0.89543 0 0 0.895433 0 2V15.8814C0 16.9859 0.895429 17.8814 2 17.8814H16.999C18.1035 17.8814 18.999 16.9859 18.999 15.8814V3.91586C18.999 2.81129 18.1035 1.91586 16.999 1.91586Z" stroke="url(#paint1_linear_0_119)" stroke-opacity="0.6" mask="url(#stroke1_0_119)"/>
+</g>
+<path id="Ellipse 72752" d="M20.6165 13.9682C20.6165 16.4046 18.6414 18.3797 16.205 18.3797C13.7686 18.3797 11.7934 16.4046 11.7934 13.9682C11.7934 11.5318 13.7686 9.55664 16.205 9.55664C18.6414 9.55664 20.6165 11.5318 20.6165 13.9682Z" fill="url(#paint2_radial_0_119)" stroke="#FDF9F0"/>
+<path id="Vector 27810" d="M14.5285 13.9674H16.2049M16.2049 13.9674H17.8813M16.2049 13.9674V12.291M16.2049 13.9674V15.6438" stroke-linecap="round" stroke="#FEF1EF"/>
+<rect id="Rectangle 455653763" x="2.51463" y="5.76953" width="6.67923" height="2.88372" rx="1.44186" fill="#FDF8F0"/>
+</g>
+<defs>
+<radialGradient id="paint0_radial_0_119" cx="0" cy="0" r="1" gradientTransform="matrix(-10.0583 -13.0373 16.3695 -7.64671 18.999 21.0369)" gradientUnits="userSpaceOnUse">
+<stop offset="0.13825" stop-color="#E0A33E"/>
+<stop offset="1" stop-color="#FFC675"/>
+</radialGradient>
+<linearGradient id="paint1_linear_0_119" x1="9.49948" y1="0" x2="9.49948" y2="17.8814" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</linearGradient>
+<radialGradient id="paint2_radial_0_119" cx="0" cy="0" r="1" gradientTransform="matrix(-4.14164 -5.70384 6.74037 -3.34543 20.1165 19.2603)" gradientUnits="userSpaceOnUse">
+<stop offset="0.13825" stop-color="#E0A33E"/>
+<stop offset="1" stop-color="#FFC675"/>
+</radialGradient>
+<path id="stroke0_0_119" d="M0 2C0 0.895433 0.89543 0 2 0H7.80834C8.13898 0 8.46446 0.0819728 8.75566 0.238583L11.4307 1.67728C11.7219 1.83389 12.0474 1.91586 12.378 1.91586H16.999C18.1035 1.91586 18.999 2.81129 18.999 3.91586V15.8814C18.999 16.9859 18.1035 17.8814 16.999 17.8814H2C0.895429 17.8814 0 16.9859 0 15.8814V2Z"/>
+</defs>
+</svg>
